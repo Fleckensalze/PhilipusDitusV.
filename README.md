@@ -21,7 +21,7 @@
 I design and optimize robust backend systems in **C# / .NET** with **SQL Server**, paired with modern, responsive web frontends built using **PrimeVue**, **Vue**, **JavaScript**, and **Vite**. This is the stack I work with day to day on professional and private client projects.
 
 ### My Own Tooling
-Outside of client work I build with **TypeScript**, **React**, **Vite**, and **Cloudflare Workers**, and write performance-driven systems in **Luau** for Roblox Studio — plus native **Kotlin / Jetpack Compose** apps. The projects below are the side of the portfolio you can actually run and inspect.
+Outside of client work I build with **TypeScript**, **React**, **Vite**, and **Cloudflare Workers**, and write performance-driven systems in **Luau** for Roblox Studio — plus native **Kotlin / Jetpack Compose** apps.
 
 ### Roblox Development
 With over seven years of active experience in Roblox Studio, my core strength is engineering performance-driven systems using **Luau**. I also design custom Studio plugins, visual effects (VFX), responsive UI, and built assets — and I run an in-house **Lua/Luau obfuscation pipeline** to protect the systems I ship.
