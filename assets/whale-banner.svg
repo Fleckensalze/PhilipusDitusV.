@@ -1,237 +1,313 @@
-Start check: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-label="Fleckensal
-End check: "317" class="mono-xs" text-anchor="end" fill="#4B5563" letter-spacing="0.6">ATLAS.CORE // SYNC 100%</text>
-  </g>
-</svg>
-Total lines: 684
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-label="Fleckensalze Animated Whale Terminal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" role="img" aria-label="Fleckensalze Animated Alpine Terminal">
   <defs>
-    <!-- Kimi-Inspired Atmospheric Mist & Layered Terrain Silhouettes -->
-    <linearGradient id="skyHaze" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#07090B" />
-      <stop offset="60%" stop-color="#0A0E13" />
-      <stop offset="100%" stop-color="#111921" />
-    </linearGradient>
-
-    <linearGradient id="mistRidgeBack" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1B2733" stop-opacity="0.62" />
-      <stop offset="100%" stop-color="#07090B" stop-opacity="0.96" />
-    </linearGradient>
-
-    <linearGradient id="mistRidgeMid" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#141E27" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#07090B" stop-opacity="0.98" />
-    </linearGradient>
-
-    <linearGradient id="mistRidgeFront" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0B0E12" stop-opacity="0.90" />
-      <stop offset="100%" stop-color="#06080A" stop-opacity="1" />
-    </linearGradient>
-
-    <!-- Soft Fog Masks for Ghostly Background Code -->
-    <radialGradient id="codeMaskLeft" cx="14%" cy="20%" r="26%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="codeMaskHeader" cx="68%" cy="24%" r="32%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.90" />
-      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.40" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="codeMaskBottom" cx="74%" cy="92%" r="26%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.80" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
-    </radialGradient>
-
-    <mask id="codeFogMask">
-      <rect x="0" y="0" width="920" height="370" fill="#000000" />
-      <rect x="0" y="0" width="920" height="370" fill="url(#codeMaskLeft)" />
-      <rect x="0" y="0" width="920" height="370" fill="url(#codeMaskHeader)" />
-      <rect x="0" y="0" width="920" height="370" fill="url(#codeMaskBottom)" />
-    </mask>
-
-    <!-- Atmospheric Fog Blur (strictly for drifting cloud mist) -->
-    <filter id="fogBlur" x="-20%" y="-40%" width="140%" height="180%">
-      <feGaussianBlur stdDeviation="20" />
-    </filter>
-
     <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="919" height="369" rx="8" />
+      <rect x="0.5" y="0.5" width="939" height="399" rx="8" />
     </clipPath>
-
-    <clipPath id="tideClip">
-      <rect x="34" y="305" width="360" height="38" />
+    <clipPath id="leftClip">
+      <rect x="10" y="10" width="478" height="380" />
+    </clipPath>
+    <clipPath id="codePeakClip">
+      <path d="M 485 399 L 518 224 L 548 258 L 594 148 L 628 186 L 686 64 L 722 108 L 774 32 L 822 92 L 872 52 L 940 128 L 940 399 Z" />
+    </clipPath>
+    <clipPath id="frierenCloakClip">
+      <path d="M 80 158 L 62 254 L 166 254 L 148 158 Z" />
+    </clipPath>
+    <clipPath id="eyeClipL">
+      <path d="M 94.0 102.5 C 97.5 100.8, 103.5 101.0, 106.0 103.2 C 105.4 108.4, 102.0 109.8, 98.8 109.5 C 95.8 109.2, 94.2 106.5, 94.0 102.5 Z" />
+    </clipPath>
+    <clipPath id="eyeClipR">
+      <path d="M 122.0 103.2 C 124.5 101.0, 130.5 100.8, 134.0 102.5 C 133.8 106.5, 132.2 109.2, 129.2 109.5 C 126.0 109.8, 122.6 108.4, 122.0 103.2 Z" />
     </clipPath>
   </defs>
 
   <style><![CDATA[
-    .mono {
-      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
-      font-size: 11.5px;
-    }
-    .mono-sm {
-      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
-      font-size: 10.5px;
-    }
-    .mono-xs {
-      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+    .ascii-xs {
+      font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'Liberation Mono', 'DejaVu Sans Mono', 'Lucida Console', 'Courier New', monospace;
       font-size: 9.2px;
     }
-    .code-bg {
-      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
-      font-size: 9.5px;
-      fill: #86EFAC;
-      opacity: 0.14;
+    .ascii-sm {
+      font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'Liberation Mono', 'DejaVu Sans Mono', 'Lucida Console', 'Courier New', monospace;
+      font-size: 10px;
     }
-    .ascii-field {
-      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
-      font-size: 9.5px;
+    .whale {
+      font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'Liberation Mono', 'DejaVu Sans Mono', 'Lucida Console', 'Courier New', monospace;
+      font-size: 9.2px;
+    }
+    .code-mtn {
+      font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'Liberation Mono', 'DejaVu Sans Mono', 'Lucida Console', 'Courier New', monospace;
+      font-size: 9.2px;
+    }
+    .cloak-code {
+      font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'Liberation Mono', 'DejaVu Sans Mono', 'Lucida Console', 'Courier New', monospace;
+      font-size: 7.4px;
+      fill: #86EFAC;
+      opacity: 0.24;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'Liberation Mono', 'DejaVu Sans Mono', 'Lucida Console', 'Courier New', monospace;
+      font-size: 11.2px;
+    }
+    .mono-xs {
+      font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'Liberation Mono', 'DejaVu Sans Mono', 'Lucida Console', 'Courier New', monospace;
+      font-size: 9.8px;
     }
     .ui-sans {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
     }
 
-    /* Gentle Organic Mist Drift */
-    .mist-drift-a { animation: mistA 22s ease-in-out infinite; }
-    .mist-drift-b { animation: mistB 28s ease-in-out infinite; }
+    /* Cascading Emerald Code-Mountain Wave */
+    .mtn-code-a { fill: #86EFAC; animation: codeWave 6.0s ease-in-out infinite; }
+    .mtn-code-b { fill: #4ADE80; animation: codeWave 6.0s ease-in-out infinite; }
+    @keyframes codeWave {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.48; }
+    }
+
+    /* Atmospheric Mist Drift, Stars, Orbit & Shooting Star */
+    .mist-drift-a { animation: mistA 16s ease-in-out infinite; }
+    .mist-drift-b { animation: mistB 22s ease-in-out infinite; }
     @keyframes mistA {
-      0%, 100% { transform: translateX(0px); }
-      50% { transform: translateX(26px); }
+      0%, 100% { transform: translateX(-14px); }
+      50% { transform: translateX(16px); }
     }
     @keyframes mistB {
-      0%, 100% { transform: translateX(0px); }
-      50% { transform: translateX(-24px); }
+      0%, 100% { transform: translateX(14px); }
+      50% { transform: translateX(-16px); }
     }
-
-    /* Subtle Code Mist Breath */
-    .code-breath { animation: codeBreath 9s ease-in-out infinite; }
-    @keyframes codeBreath {
-      0%, 100% { opacity: 0.80; }
+    .star-a { animation: starTwinkle 3.4s ease-in-out infinite; }
+    .star-b { animation: starTwinkle 4.6s ease-in-out 1.5s infinite; }
+    .star-c { animation: starTwinkle 5.2s ease-in-out 2.8s infinite; }
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.25; }
       50% { opacity: 1; }
     }
-
-    /* Serene Orbital Ring Rotation */
-    .orbit-spin {
+    .sky-orbit {
       transform-origin: 0px 0px;
-      animation: orbitSpin 68s linear infinite;
+      animation: skySpin 56s linear infinite;
     }
-    @keyframes orbitSpin {
+    @keyframes skySpin {
       0% { transform: rotate(0deg); }
       100% { transform: rotate(360deg); }
     }
-
-    /* Delicate ASCII Sphere Twinkle */
-    .p-a { animation: pTwinkle 4.4s ease-in-out infinite; }
-    .p-b { animation: pTwinkle 5.6s ease-in-out 2.1s infinite; }
-    @keyframes pTwinkle {
-      0%, 100% { opacity: 0.35; }
-      50% { opacity: 1; }
+    .meteor {
+      opacity: 0;
+      animation: shootStar 8.5s ease-out infinite;
+    }
+    @keyframes shootStar {
+      0%, 66% { transform: translate(0px, 0px); opacity: 0; }
+      69% { opacity: 0.9; }
+      80% { transform: translate(96px, 28px); opacity: 0; }
+      100% { transform: translate(96px, 28px); opacity: 0; }
+    }
+    .code-wisp { animation: wispBreath 7.5s ease-in-out infinite; }
+    .code-wisp-b { animation: wispBreath 9.0s ease-in-out 3.2s infinite; }
+    @keyframes wispBreath {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.42; }
     }
 
-    /* Articulated Whale Swim Kinematics (5.2s calm cycle) */
+    /* Frieren Breeze, Scarf, Twintails & Arcane Staff Ring */
+    .frieren-breathe {
+      transform-origin: 114px 250px;
+      animation: frierenBreathe 5.4s ease-in-out infinite;
+    }
+    @keyframes frierenBreathe {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+    }
+    .tail-sway-l {
+      transform-origin: 0px 0px;
+      animation: tailSwayL 5.8s ease-in-out infinite;
+    }
+    .tail-sway-r {
+      transform-origin: 0px 0px;
+      animation: tailSwayR 6.2s ease-in-out infinite;
+    }
+    @keyframes tailSwayL {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(3.4deg); }
+    }
+    @keyframes tailSwayR {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-3.2deg); }
+    }
+    .scarf-sway {
+      transform-origin: 0px 0px;
+      animation: scarfSway 4.6s ease-in-out infinite;
+    }
+    @keyframes scarfSway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-4.5deg); }
+    }
+    .staff-orbit {
+      transform-origin: 0px 0px;
+      animation: staffSpin 18s linear infinite;
+    }
+    @keyframes staffSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .gem-core { animation: gemPulse 3.0s ease-in-out infinite; }
+    .gem-ring { animation: gemRing 3.0s ease-in-out infinite; }
+    @keyframes gemPulse {
+      0%, 100% { fill: #86EFAC; }
+      50% { fill: #E0F2FE; }
+    }
+    @keyframes gemRing {
+      0%, 100% { transform: scale(1); opacity: 0.28; }
+      50% { transform: scale(1.38); opacity: 0.62; }
+    }
+
+    /* Rising Mana Petals & Motes */
+    .petal-a { animation: petalA 6.4s ease-in-out infinite; }
+    .petal-b { animation: petalB 7.8s ease-in-out 2.1s infinite; }
+    .petal-c { animation: petalA 7.0s ease-in-out 4.0s infinite; }
+    .petal-d { animation: petalB 8.6s ease-in-out 5.3s infinite; }
+    @keyframes petalA {
+      0%   { transform: translate(0px, 8px); opacity: 0; }
+      22%  { opacity: 0.95; }
+      78%  { opacity: 0.65; }
+      100% { transform: translate(16px, -30px); opacity: 0; }
+    }
+    @keyframes petalB {
+      0%   { transform: translate(6px, 10px); opacity: 0; }
+      22%  { opacity: 0.90; }
+      78%  { opacity: 0.60; }
+      100% { transform: translate(-12px, -34px); opacity: 0; }
+    }
+
+    /* Whale Swim Kinematics (5.4s serene cycle) */
     .whale-swim {
       transform-origin: 0px 0px;
-      animation: whaleSwim 5.2s ease-in-out infinite;
+      animation: whaleSwim 5.4s ease-in-out infinite;
     }
     @keyframes whaleSwim {
       0%, 100% { transform: translateY(0px) rotate(0deg); }
-      25% { transform: translateY(-6.5px) rotate(-1.1deg); }
-      50% { transform: translateY(-1px) rotate(0.35deg); }
-      75% { transform: translateY(4.5px) rotate(1.0deg); }
+      25% { transform: translateY(-5.5px) rotate(-1.1deg); }
+      50% { transform: translateY(-0.5px) rotate(0.35deg); }
+      75% { transform: translateY(4.2px) rotate(1.0deg); }
     }
-
     .whale-tail {
       transform-origin: 0px 0px;
-      animation: tailFlex 5.2s ease-in-out infinite;
+      animation: tailFlex 5.4s ease-in-out infinite;
     }
     @keyframes tailFlex {
       0%, 100% { transform: rotate(0.4deg); }
-      22% { transform: rotate(-2.7deg); }
-      52% { transform: rotate(1.1deg); }
-      78% { transform: rotate(2.5deg); }
+      22% { transform: rotate(-4.2deg); }
+      52% { transform: rotate(1.3deg); }
+      78% { transform: rotate(3.8deg); }
     }
 
-    /* Double Blink */
-    .eye-blink { opacity: 0; }
-    .eye-open  { animation: eyeOpen 5.2s steps(1, end) infinite; }
-    .eye-blink { animation: eyeBlink 5.2s steps(1, end) infinite; }
+    /* Shared Serene Double Blink */
+    .eye-open  { animation: eyeOpen 5.4s steps(1, end) infinite; }
+    .eye-blink { animation: eyeBlink 5.4s steps(1, end) infinite; opacity: 0; }
     @keyframes eyeOpen {
-      0%, 71%, 76%, 81%, 85%, 100% { opacity: 1; }
-      72%, 75%, 82%, 84% { opacity: 0; }
+      0%, 69.9%, 73.1%, 77.9%, 81.1%, 100% { opacity: 1; }
+      70%, 73%, 78%, 81% { opacity: 0; }
     }
     @keyframes eyeBlink {
-      0%, 71%, 76%, 81%, 85%, 100% { opacity: 0; }
-      72%, 75%, 82%, 84% { opacity: 1; }
+      0%, 69.9%, 73.1%, 77.9%, 81.1%, 100% { opacity: 0; }
+      70%, 73%, 78%, 81% { opacity: 1; }
     }
 
-    /* Clean Typographic Blowhole Spout (5.2s synced) */
-    .spout-core {
-      transform-origin: 0px 0px;
-      animation: spoutCore 5.2s ease-out infinite;
-      opacity: 0;
+    /* Whale Blowhole Fountain */
+    .spout-jet { transform-origin: 0px 0px; animation: spoutJet 5.4s ease-out infinite; opacity: 0; }
+    @keyframes spoutJet {
+      0%, 15% { transform: translateY(3px) scaleY(0.2); opacity: 0; }
+      22% { transform: translateY(-2px) scaleY(1); opacity: 0.95; }
+      38% { transform: translateY(-9px) scaleY(1); opacity: 0.72; }
+      52% { transform: translateY(-14px) scaleY(0.75); opacity: 0; }
+      100% { transform: translateY(-14px) scaleY(0.75); opacity: 0; }
     }
-    @keyframes spoutCore {
-      0%, 18% { transform: translateY(3px) scaleY(0.2); opacity: 0; }
-      24% { transform: translateY(-2px) scaleY(1); opacity: 0.9; }
-      40% { transform: translateY(-9px) scaleY(1); opacity: 0.6; }
-      54% { transform: translateY(-14px) scaleY(0.8); opacity: 0; }
-      100% { transform: translateY(-14px) scaleY(0.8); opacity: 0; }
+    .drop-c  { animation: dropC  5.4s ease-out infinite; opacity: 0; }
+    .drop-l1 { animation: dropL1 5.4s ease-out infinite; opacity: 0; }
+    .drop-l2 { animation: dropL2 5.4s ease-out infinite; opacity: 0; }
+    .drop-r1 { animation: dropR1 5.4s ease-out infinite; opacity: 0; }
+    .drop-r2 { animation: dropR2 5.4s ease-out infinite; opacity: 0; }
+    @keyframes dropC {
+      0%, 18% { transform: translate(0px, -6px); opacity: 0; }
+      26% { transform: translate(0px, -28px); opacity: 1; }
+      40% { transform: translate(-1px, -34px); opacity: 0.8; }
+      56% { transform: translate(-2px, -24px); opacity: 0; }
+      100% { transform: translate(-2px, -24px); opacity: 0; }
     }
-
-    .drop-l1 { transform-origin: 0px 0px; animation: dropL1 5.2s ease-out infinite; opacity: 0; }
-    .drop-l2 { transform-origin: 0px 0px; animation: dropL2 5.2s ease-out infinite; opacity: 0; }
-    .drop-r1 { transform-origin: 0px 0px; animation: dropR1 5.2s ease-out infinite; opacity: 0; }
-    .drop-r2 { transform-origin: 0px 0px; animation: dropR2 5.2s ease-out infinite; opacity: 0; }
-    .drop-c1 { transform-origin: 0px 0px; animation: dropC1 5.2s ease-out infinite; opacity: 0; }
-
     @keyframes dropL1 {
-      0%, 20% { transform: translate(0px, 0px); opacity: 0; }
-      26% { transform: translate(-7px, -20px); opacity: 0.9; }
-      40% { transform: translate(-18px, -29px); opacity: 0.75; }
-      56% { transform: translate(-26px, -18px); opacity: 0; }
-      100% { transform: translate(-26px, -18px); opacity: 0; }
+      0%, 19% { transform: translate(-2px, -6px); opacity: 0; }
+      27% { transform: translate(-10px, -24px); opacity: 0.92; }
+      42% { transform: translate(-20px, -31px); opacity: 0.72; }
+      58% { transform: translate(-28px, -20px); opacity: 0; }
+      100% { transform: translate(-28px, -20px); opacity: 0; }
     }
     @keyframes dropL2 {
-      0%, 22% { transform: translate(0px, -2px); opacity: 0; }
-      29% { transform: translate(-12px, -24px); opacity: 0.8; }
-      43% { transform: translate(-26px, -25px); opacity: 0.65; }
-      58% { transform: translate(-35px, -11px); opacity: 0; }
-      100% { transform: translate(-35px, -11px); opacity: 0; }
+      0%, 21% { transform: translate(-3px, -6px); opacity: 0; }
+      29% { transform: translate(-15px, -18px); opacity: 0.85; }
+      44% { transform: translate(-28px, -22px); opacity: 0.58; }
+      60% { transform: translate(-38px, -12px); opacity: 0; }
+      100% { transform: translate(-38px, -12px); opacity: 0; }
     }
     @keyframes dropR1 {
-      0%, 20% { transform: translate(0px, 0px); opacity: 0; }
-      26% { transform: translate(7px, -20px); opacity: 0.9; }
-      40% { transform: translate(18px, -29px); opacity: 0.75; }
-      56% { transform: translate(26px, -18px); opacity: 0; }
-      100% { transform: translate(26px, -18px); opacity: 0; }
+      0%, 19% { transform: translate(2px, -6px); opacity: 0; }
+      27% { transform: translate(10px, -24px); opacity: 0.92; }
+      42% { transform: translate(20px, -31px); opacity: 0.72; }
+      58% { transform: translate(28px, -20px); opacity: 0; }
+      100% { transform: translate(28px, -20px); opacity: 0; }
     }
     @keyframes dropR2 {
-      0%, 22% { transform: translate(0px, -2px); opacity: 0; }
-      29% { transform: translate(12px, -24px); opacity: 0.8; }
-      43% { transform: translate(26px, -25px); opacity: 0.65; }
-      58% { transform: translate(35px, -11px); opacity: 0; }
-      100% { transform: translate(35px, -11px); opacity: 0; }
-    }
-    @keyframes dropC1 {
-      0%, 19% { transform: translate(0px, 0px); opacity: 0; }
-      26% { transform: translate(-1px, -28px); opacity: 0.95; }
-      40% { transform: translate(-3px, -35px); opacity: 0.75; }
-      55% { transform: translate(-5px, -26px); opacity: 0; }
-      100% { transform: translate(-5px, -26px); opacity: 0; }
+      0%, 21% { transform: translate(3px, -6px); opacity: 0; }
+      29% { transform: translate(15px, -18px); opacity: 0.85; }
+      44% { transform: translate(28px, -22px); opacity: 0.58; }
+      60% { transform: translate(38px, -12px); opacity: 0; }
+      100% { transform: translate(38px, -12px); opacity: 0; }
     }
 
-    /* Seamless Gentle Tidal ASCII Sway (zero jump on any OS font width) */
-    .tide-1 { animation: tideSwayA 11s ease-in-out infinite; }
-    .tide-2 { animation: tideSwayB 14s ease-in-out infinite; }
-    @keyframes tideSwayA {
-      0%, 100% { transform: translateX(0px); }
-      50% { transform: translateX(-26px); }
+    /* Travelling Cloud-Sea Waves */
+    .wave-crest { fill: #7DD3FC; animation: waveCrest 3.1s ease-in-out infinite; }
+    @keyframes waveCrest {
+      0%, 100% { transform: translateY(0px); fill: #627C8E; opacity: 0.55; }
+      50% { transform: translateY(-3.5px); fill: #BAE6FD; opacity: 0.98; }
     }
-    @keyframes tideSwayB {
-      0%, 100% { transform: translateX(-24px); }
-      50% { transform: translateX(0px); }
+    .wave-mid { fill: #4A6B7F; animation: waveMid 3.7s ease-in-out infinite; }
+    @keyframes waveMid {
+      0%, 100% { transform: translateY(-1.5px); opacity: 0.42; }
+      50% { transform: translateY(2px); opacity: 0.82; }
+    }
+    .wave-deep { animation: waveDeep 8s ease-in-out infinite; }
+    @keyframes waveDeep {
+      0%, 100% { transform: translateX(0px); opacity: 0.42; }
+      50% { transform: translateX(-8px); opacity: 0.72; }
     }
 
-    /* Crisp Terminal Cursor */
+    /* Terminal Live Sync, Scanner & Pill Highlights */
+    .sync-bar { fill: #193547; animation: syncSweep 2.4s ease-in-out infinite; }
+    @keyframes syncSweep {
+      0%, 100% { fill: #193547; opacity: 0.75; }
+      45%, 55% { fill: #86EFAC; opacity: 1; }
+    }
+    .status-dot { animation: dotPulse 2.4s ease-in-out infinite; }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .scan-0 { animation: scan0 10s steps(1, end) infinite; }
+    .scan-1 { animation: scan1 10s steps(1, end) infinite; }
+    .scan-2 { animation: scan2 10s steps(1, end) infinite; }
+    .scan-3 { animation: scan3 10s steps(1, end) infinite; }
+    .scan-4 { animation: scan4 10s steps(1, end) infinite; }
+    @keyframes scan0 { 0%, 19.9% { opacity: 1; } 20%, 100% { opacity: 0.2; } }
+    @keyframes scan1 { 0%, 19.9% { opacity: 0.2; } 20%, 39.9% { opacity: 1; } 40%, 100% { opacity: 0.2; } }
+    @keyframes scan2 { 0%, 39.9% { opacity: 0.2; } 40%, 59.9% { opacity: 1; } 60%, 100% { opacity: 0.2; } }
+    @keyframes scan3 { 0%, 59.9% { opacity: 0.2; } 60%, 79.9% { opacity: 1; } 80%, 100% { opacity: 0.2; } }
+    @keyframes scan4 { 0%, 79.9% { opacity: 0.2; } 80%, 100% { opacity: 1; } }
+
+    .pill-0 { animation: pillGlow 8s ease-in-out 0s infinite; }
+    .pill-1 { animation: pillGlow 8s ease-in-out 2s infinite; }
+    .pill-2 { animation: pillGlow 8s ease-in-out 4s infinite; }
+    .pill-3 { animation: pillGlow 8s ease-in-out 6s infinite; }
+    @keyframes pillGlow {
+      0%, 20%, 100% { stroke: #2A4659; }
+      10% { stroke: #86EFAC; }
+    }
+
     .cursor { animation: blinkCursor 1.05s steps(1, end) infinite; }
     @keyframes blinkCursor {
       0%, 50% { opacity: 1; }
@@ -239,451 +315,407 @@ Total lines: 684
     }
   ]]></style>
 
-  <!-- Deep Matte Obsidian Base with Subtle Atmospheric Horizon Haze -->
-  <rect x="0.5" y="0.5" width="919" height="369" rx="8" fill="url(#skyHaze)" stroke="#181D22" stroke-width="1" />
+  <!-- Deep Alpine Twilight Slate Base -->
+  <rect x="0.5" y="0.5" width="939" height="399" rx="8" fill="#08131B" stroke="#1E3849" stroke-width="1" />
 
   <g clip-path="url(#cardClip)">
     <!-- =================================================================== -->
-    <!-- KIMI-INSPIRED LAYERED MISTY RIDGES & ATMOSPHERIC FOG                -->
+    <!-- LAYERED MISTY ALPINE MOUNTAIN PANORAMA (ZERO GRADIENTS, ZERO BLUR)  -->
     <!-- =================================================================== -->
-    <!-- Distant hazy mountain/sea ridges -->
-    <path d="M 0 256 L 68 206 L 136 238 L 204 190 L 274 234 L 356 198 L 448 250 L 552 204 L 648 242 L 752 180 L 838 220 L 920 192 L 920 370 L 0 370 Z" fill="url(#mistRidgeBack)" />
-    <!-- Soft mid-layer fog separating far and mid peaks -->
-    <ellipse class="mist-drift-a" cx="250" cy="242" rx="240" ry="32" fill="#233240" opacity="0.30" filter="url(#fogBlur)" />
-    <ellipse class="mist-drift-b" cx="690" cy="218" rx="250" ry="38" fill="#263847" opacity="0.26" filter="url(#fogBlur)" />
+    <path d="M 0 120 Q 220 96, 470 116 T 940 94 L 940 400 L 0 400 Z" fill="#0C1B25" />
 
-    <!-- Mid ridges -->
-    <path d="M 0 286 L 88 254 L 172 282 L 256 246 L 348 278 L 432 250 L 518 286 L 624 252 L 716 280 L 814 230 L 920 262 L 920 370 L 0 370 Z" fill="url(#mistRidgeMid)" />
-    <ellipse class="mist-drift-a" cx="460" cy="306" rx="350" ry="36" fill="#1D2A36" opacity="0.28" filter="url(#fogBlur)" />
-
-    <!-- Foreground dark ridge -->
-    <path d="M 0 318 Q 160 296, 330 314 T 680 308 T 920 298 L 920 370 L 0 370 Z" fill="url(#mistRidgeFront)" />
-
-    <!-- =================================================================== -->
-    <!-- GHOSTLY CODE STREAM IN THE MIST (Kimi K3.1 Pro motif)               -->
-    <!-- =================================================================== -->
-    <g class="code-bg code-breath" mask="url(#codeFogMask)">
-      <text x="22" y="32" xml:space="preserve">if (node.active) {</text>
-      <text x="22" y="46" xml:space="preserve">  canvas.width = window.innerWidth;</text>
-      <text x="22" y="60" xml:space="preserve">  particles.push({ x, y, r, alpha });</text>
-      <text x="22" y="74" xml:space="preserve">  const wave = Math.sin(time * 0.0014);</text>
-      <text x="22" y="88" xml:space="preserve">  ctx.fillText(glyph, x, y);</text>
-      <text x="22" y="102" xml:space="preserve">}</text>
-      <text x="426" y="26" xml:space="preserve">--!strict</text>
-      <text x="426" y="40" xml:space="preserve">local vm = ObsidianVM.hydrate(bytecode)</text>
-      <text x="568" y="54" xml:space="preserve">while vm.pc &lt;= #ops do</text>
-      <text x="446" y="68" xml:space="preserve">  local op = ops[vm.pc]; vm.pc += 1</text>
-      <text x="524" y="82" xml:space="preserve">  JanusGate:resolve(op, ctx)</text>
-      <text x="438" y="96" xml:space="preserve">  Sentinel.integrity(node.hash, dt)</text>
-      <text x="618" y="110" xml:space="preserve">  FuryTank.Turret:SolveBallistics(dt)</text>
-      <text x="462" y="124" xml:space="preserve">end</text>
-      <text x="438" y="342" xml:space="preserve">await sql.ExecuteAsync(command, ct);</text>
-      <text x="592" y="356" xml:space="preserve">return Math.max(0, state.sync - drift);</text>
-      <text x="738" y="364" xml:space="preserve">// atlas.core // ready</text>
-    </g>
-
-    <!-- =================================================================== -->
-    <!-- ORI-INSPIRED PROCEDURAL ASCII SPHERE + ORBITS (cx=214, cy=185)      -->
-    <!-- =================================================================== -->
-    <g transform="translate(214, 185)">
-      <circle cx="0" cy="0" r="152" fill="none" stroke="#475569" stroke-opacity="0.22" stroke-width="0.65" />
-      <circle cx="0" cy="0" r="166" fill="none" stroke="#334155" stroke-opacity="0.16" stroke-width="0.6" stroke-dasharray="180 65 90 45" />
-      <!-- Accent chartreuse arc sweeping outer left-bottom curve (echoing input_file_0.png) -->
-      <path d="M -154 28 A 156 156 0 0 0 68 140" fill="none" stroke="#BEF264" stroke-opacity="0.50" stroke-width="0.8" />
-
-      <!-- Slowly drifting diamond orbit markers -->
-      <g class="orbit-spin">
-        <rect x="-2.20" y="-2.20" width="4.4" height="4.4" fill="#BEF264" fill-opacity="0.9" transform="translate(-119.8 -93.6) rotate(45)" />
-        <rect x="-2.40" y="-2.40" width="4.8" height="4.8" fill="#84CC16" fill-opacity="0.72" transform="translate(-162.4 34.5) rotate(45)" />
-        <rect x="-1.90" y="-1.90" width="3.8" height="3.8" fill="#BEF264" fill-opacity="0.78" transform="translate(-102.2 130.8) rotate(45)" />
-        <rect x="-2.00" y="-2.00" width="4.0" height="4.0" fill="#A3E635" fill-opacity="0.65" transform="translate(148.7 -31.6) rotate(45)" />
-        <rect x="-2.20" y="-2.20" width="4.4" height="4.4" fill="#BEF264" fill-opacity="0.78" transform="translate(162.4 34.5) rotate(45)" />
-        <rect x="-1.80" y="-1.80" width="3.6" height="3.6" fill="#65A30D" fill-opacity="0.65" transform="translate(89.3 123.0) rotate(45)" />
-        <rect x="-1.90" y="-1.90" width="3.8" height="3.8" fill="#84CC16" fill-opacity="0.55" transform="translate(5.3 -151.9) rotate(45)" />
+    <!-- Subtle Sky Orbit Ring & Diamond Telemetry Nodes -->
+    <g transform="translate(338, 114)" opacity="0.34">
+      <circle cx="0" cy="0" r="102" fill="none" stroke="#3D5D70" stroke-width="0.6" stroke-dasharray="110 40 60 35" />
+      <g class="sky-orbit">
+        <rect x="-1.8" y="-1.8" width="3.6" height="3.6" fill="#86EFAC" transform="translate(-72, -72) rotate(45)" />
+        <rect x="-1.6" y="-1.6" width="3.2" height="3.2" fill="#7DD3FC" transform="translate(96, -34) rotate(45)" />
+        <rect x="-1.6" y="-1.6" width="3.2" height="3.2" fill="#86EFAC" transform="translate(42, 92) rotate(45)" />
       </g>
     </g>
 
-    <!-- Dense Rim + Airy Interior ASCII Particle Field -->
-    <g class="ascii-field">
-      <text x="237.5" y="323.4" class="p-a" fill="#94A3B8" fill-opacity="0.37">+</text>
-      <text x="235.5" y="292.9" fill="#CBD5E1" fill-opacity="0.22">·</text>
-      <text x="240.7" y="327.4" fill="#94A3B8" fill-opacity="0.43">+</text>
-      <text x="133.6" y="311.2" class="p-a" fill="#64748B" fill-opacity="0.2">·</text>
-      <text x="297.2" y="66.5" class="p-a" fill="#64748B" fill-opacity="0.35">~</text>
-      <text x="174.5" y="326.9" class="p-a" fill="#CBD5E1" fill-opacity="0.37">·</text>
-      <text x="134.4" y="57.3" class="p-b" fill="#64748B" fill-opacity="0.47">·</text>
-      <text x="251.5" y="329.2" fill="#94A3B8" fill-opacity="0.38">+</text>
-      <text x="218.1" y="309.2" class="p-b" fill="#94A3B8" fill-opacity="0.41">·</text>
-      <text x="335.7" y="209.9" fill="#CBD5E1" fill-opacity="0.49">·</text>
-      <text x="162.7" y="304.2" class="p-b" fill="#94A3B8" fill-opacity="0.21">~</text>
-      <text x="87.0" y="133.5" fill="#94A3B8" fill-opacity="0.29">+</text>
-      <text x="311.6" y="247.7" fill="#64748B" fill-opacity="0.45">*</text>
-      <text x="114.6" y="272.9" fill="#94A3B8" fill-opacity="0.51">.</text>
-      <text x="281.4" y="244.1" class="p-b" fill="#64748B" fill-opacity="0.17">·</text>
-      <text x="328.5" y="275.4" fill="#94A3B8" fill-opacity="0.22">·</text>
-      <text x="233.1" y="79.9" fill="#94A3B8" fill-opacity="0.2">·</text>
-      <text x="312.4" y="222.5" fill="#94A3B8" fill-opacity="0.22">+</text>
-      <text x="77.2" y="156.5" fill="#CBD5E1" fill-opacity="0.26">*</text>
-      <text x="247.8" y="323.1" fill="#64748B" fill-opacity="0.42">·</text>
-      <text x="306.3" y="272.8" class="p-a" fill="#94A3B8" fill-opacity="0.37">·</text>
-      <text x="113.5" y="76.4" class="p-b" fill="#94A3B8" fill-opacity="0.19">·</text>
-      <text x="72.6" y="198.0" fill="#64748B" fill-opacity="0.25">~</text>
-      <text x="262.0" y="307.1" class="p-a" fill="#CBD5E1" fill-opacity="0.31">+</text>
-      <text x="256.3" y="294.9" fill="#94A3B8" fill-opacity="0.26">*</text>
-      <text x="301.2" y="229.7" fill="#CBD5E1" fill-opacity="0.16">+</text>
-      <text x="275.1" y="290.2" fill="#94A3B8" fill-opacity="0.48">+</text>
-      <text x="70.3" y="226.7" class="p-b" fill="#64748B" fill-opacity="0.22">~</text>
-      <text x="319.3" y="225.5" fill="#CBD5E1" fill-opacity="0.16">·</text>
-      <text x="349.3" y="219.5" fill="#94A3B8" fill-opacity="0.5">·</text>
-      <text x="168.0" y="292.8" class="p-a" fill="#94A3B8" fill-opacity="0.32">.</text>
-      <text x="99.9" y="157.5" fill="#94A3B8" fill-opacity="0.48">·</text>
-      <text x="261.0" y="256.8" fill="#CBD5E1" fill-opacity="0.21">+</text>
-      <text x="315.7" y="275.1" fill="#94A3B8" fill-opacity="0.26">.</text>
-      <text x="249.7" y="303.8" class="p-a" fill="#94A3B8" fill-opacity="0.25">~</text>
-      <text x="230.4" y="62.1" fill="#64748B" fill-opacity="0.36">~</text>
-      <text x="278.7" y="239.8" fill="#64748B" fill-opacity="0.2">*</text>
-      <text x="289.3" y="286.1" fill="#94A3B8" fill-opacity="0.48">+</text>
-      <text x="146.1" y="67.0" class="p-b" fill="#CBD5E1" fill-opacity="0.51">+</text>
-      <text x="201.5" y="36.7" class="p-a" fill="#CBD5E1" fill-opacity="0.26">·</text>
-      <text x="246.9" y="150.9" class="p-b" fill="#94A3B8" fill-opacity="0.19">~</text>
-      <text x="329.9" y="239.0" fill="#CBD5E1" fill-opacity="0.4">+</text>
-      <text x="95.6" y="102.8" class="p-a" fill="#CBD5E1" fill-opacity="0.38">+</text>
-      <text x="80.8" y="241.6" fill="#94A3B8" fill-opacity="0.29">·</text>
-      <text x="143.6" y="62.7" fill="#CBD5E1" fill-opacity="0.23">*</text>
-      <text x="180.4" y="286.3" fill="#CBD5E1" fill-opacity="0.18">.</text>
-      <text x="152.5" y="311.1" class="p-b" fill="#CBD5E1" fill-opacity="0.45">~</text>
-      <text x="333.6" y="255.5" fill="#94A3B8" fill-opacity="0.19">·</text>
-      <text x="231.4" y="293.5" fill="#CBD5E1" fill-opacity="0.24">·</text>
-      <text x="338.4" y="246.3" fill="#64748B" fill-opacity="0.42">·</text>
-      <text x="218.1" y="292.7" class="p-b" fill="#94A3B8" fill-opacity="0.22">+</text>
-      <text x="261.8" y="42.2" fill="#64748B" fill-opacity="0.5">·</text>
-      <text x="186.1" y="42.2" fill="#CBD5E1" fill-opacity="0.48">~</text>
-      <text x="75.3" y="230.0" fill="#CBD5E1" fill-opacity="0.44">.</text>
-      <text x="223.6" y="326.3" fill="#64748B" fill-opacity="0.26">·</text>
-      <text x="327.0" y="247.7" fill="#94A3B8" fill-opacity="0.41">*</text>
-      <text x="159.1" y="283.6" fill="#CBD5E1" fill-opacity="0.19">+</text>
-      <text x="73.6" y="150.6" fill="#64748B" fill-opacity="0.34">·</text>
-      <text x="352.1" y="210.5" fill="#64748B" fill-opacity="0.42">+</text>
-      <text x="118.1" y="122.6" class="p-b" fill="#64748B" fill-opacity="0.17">+</text>
-      <text x="205.6" y="316.9" class="p-b" fill="#64748B" fill-opacity="0.43">·</text>
-      <text x="222.4" y="301.0" fill="#64748B" fill-opacity="0.33">·</text>
-      <text x="284.5" y="309.2" fill="#94A3B8" fill-opacity="0.44">+</text>
-      <text x="312.2" y="264.3" class="p-b" fill="#CBD5E1" fill-opacity="0.3">+</text>
-      <text x="168.2" y="52.1" fill="#CBD5E1" fill-opacity="0.45">+</text>
-      <text x="140.2" y="290.5" fill="#64748B" fill-opacity="0.16">·</text>
-      <text x="277.4" y="234.5" class="p-b" fill="#64748B" fill-opacity="0.22">~</text>
-      <text x="77.1" y="166.2" fill="#CBD5E1" fill-opacity="0.33">~</text>
-      <text x="148.7" y="318.8" fill="#94A3B8" fill-opacity="0.48">.</text>
-      <text x="98.8" y="130.9" fill="#94A3B8" fill-opacity="0.47">~</text>
-      <text x="137.6" y="283.7" fill="#CBD5E1" fill-opacity="0.36">.</text>
-      <text x="328.6" y="253.4" fill="#CBD5E1" fill-opacity="0.41">·</text>
-      <text x="98.6" y="264.1" fill="#CBD5E1" fill-opacity="0.33">·</text>
-      <text x="188.4" y="44.7" fill="#CBD5E1" fill-opacity="0.23">*</text>
-      <text x="202.6" y="114.4" fill="#94A3B8" fill-opacity="0.24">.</text>
-      <text x="123.2" y="293.5" fill="#94A3B8" fill-opacity="0.26">*</text>
-      <text x="166.4" y="46.2" fill="#94A3B8" fill-opacity="0.2">~</text>
-      <text x="263.8" y="82.7" fill="#CBD5E1" fill-opacity="0.17">+</text>
-      <text x="331.0" y="254.4" class="p-b" fill="#CBD5E1" fill-opacity="0.38">+</text>
-      <text x="83.7" y="166.4" class="p-a" fill="#CBD5E1" fill-opacity="0.27">+</text>
-      <text x="221.6" y="303.4" fill="#CBD5E1" fill-opacity="0.32">+</text>
-      <text x="336.3" y="210.4" fill="#94A3B8" fill-opacity="0.19">~</text>
-      <text x="246.9" y="49.1" class="p-b" fill="#CBD5E1" fill-opacity="0.31">·</text>
-      <text x="283.9" y="279.9" fill="#64748B" fill-opacity="0.22">+</text>
-      <text x="243.1" y="127.2" fill="#CBD5E1" fill-opacity="0.22">~</text>
-      <text x="195.7" y="315.2" fill="#CBD5E1" fill-opacity="0.48">+</text>
-      <text x="213.7" y="334.8" fill="#CBD5E1" fill-opacity="0.52">+</text>
-      <text x="107.8" y="129.8" fill="#94A3B8" fill-opacity="0.49">~</text>
-      <text x="317.2" y="264.7" fill="#64748B" fill-opacity="0.26">~</text>
-      <text x="93.9" y="145.9" fill="#64748B" fill-opacity="0.2">·</text>
-      <text x="280.6" y="54.2" fill="#94A3B8" fill-opacity="0.31">~</text>
-      <text x="119.5" y="93.3" class="p-a" fill="#CBD5E1" fill-opacity="0.23">+</text>
-      <text x="356.1" y="211.1" fill="#94A3B8" fill-opacity="0.27">*</text>
-      <text x="299.5" y="241.7" fill="#CBD5E1" fill-opacity="0.24">~</text>
-      <text x="79.8" y="186.4" fill="#64748B" fill-opacity="0.31">.</text>
-      <text x="219.1" y="314.2" fill="#64748B" fill-opacity="0.47">*</text>
-      <text x="301.9" y="70.8" fill="#64748B" fill-opacity="0.46">.</text>
-      <text x="287.0" y="65.8" fill="#64748B" fill-opacity="0.32">*</text>
-      <text x="88.8" y="142.6" class="p-b" fill="#CBD5E1" fill-opacity="0.47">·</text>
-      <text x="152.4" y="319.8" fill="#CBD5E1" fill-opacity="0.3">+</text>
-      <text x="127.5" y="62.7" fill="#CBD5E1" fill-opacity="0.34">*</text>
-      <text x="241.2" y="49.3" fill="#64748B" fill-opacity="0.39">+</text>
-      <text x="294.2" y="87.3" fill="#94A3B8" fill-opacity="0.47">~</text>
-      <text x="226.0" y="309.5" fill="#64748B" fill-opacity="0.43">·</text>
-      <text x="221.5" y="69.8" class="p-a" fill="#94A3B8" fill-opacity="0.41">*</text>
-      <text x="250.9" y="61.5" fill="#64748B" fill-opacity="0.25">*</text>
-      <text x="244.1" y="75.0" fill="#94A3B8" fill-opacity="0.21">+</text>
-      <text x="93.6" y="115.6" fill="#94A3B8" fill-opacity="0.25">~</text>
-      <text x="81.6" y="214.4" fill="#64748B" fill-opacity="0.32">+</text>
-      <text x="68.6" y="225.4" fill="#64748B" fill-opacity="0.2">~</text>
-      <text x="83.4" y="127.6" fill="#CBD5E1" fill-opacity="0.49">+</text>
-      <text x="333.1" y="103.1" fill="#94A3B8" fill-opacity="0.24">·</text>
-      <text x="152.7" y="59.4" fill="#CBD5E1" fill-opacity="0.39">*</text>
-      <text x="164.5" y="312.6" fill="#64748B" fill-opacity="0.19">*</text>
-      <text x="89.7" y="258.0" fill="#64748B" fill-opacity="0.35">·</text>
-      <text x="258.3" y="65.6" class="p-b" fill="#94A3B8" fill-opacity="0.33">+</text>
-      <text x="77.5" y="153.1" fill="#CBD5E1" fill-opacity="0.37">.</text>
-      <text x="299.4" y="254.2" fill="#94A3B8" fill-opacity="0.23">·</text>
-      <text x="120.9" y="78.9" fill="#94A3B8" fill-opacity="0.2">+</text>
-      <text x="175.4" y="293.6" fill="#64748B" fill-opacity="0.19">*</text>
-      <text x="211.3" y="122.0" class="p-a" fill="#CBD5E1" fill-opacity="0.23">*</text>
-      <text x="64.9" y="195.0" fill="#94A3B8" fill-opacity="0.41">+</text>
-      <text x="154.9" y="46.8" class="p-b" fill="#64748B" fill-opacity="0.18">·</text>
-      <text x="142.4" y="67.6" class="p-b" fill="#64748B" fill-opacity="0.18">+</text>
-      <text x="293.7" y="265.6" fill="#94A3B8" fill-opacity="0.21">·</text>
-      <text x="287.8" y="93.9" fill="#94A3B8" fill-opacity="0.45">.</text>
-      <text x="356.3" y="208.3" class="p-b" fill="#94A3B8" fill-opacity="0.37">·</text>
-      <text x="341.6" y="228.6" fill="#64748B" fill-opacity="0.33">+</text>
-      <text x="329.6" y="279.4" fill="#CBD5E1" fill-opacity="0.42">+</text>
-      <text x="74.6" y="203.5" class="p-a" fill="#64748B" fill-opacity="0.42">~</text>
-      <text x="312.9" y="240.0" fill="#CBD5E1" fill-opacity="0.21">.</text>
-      <text x="189.6" y="107.1" fill="#94A3B8" fill-opacity="0.19">·</text>
-      <text x="280.5" y="59.3" class="p-b" fill="#CBD5E1" fill-opacity="0.31">·</text>
-      <text x="324.3" y="256.2" class="p-a" fill="#CBD5E1" fill-opacity="0.45">·</text>
-      <text x="186.9" y="297.4" class="p-b" fill="#64748B" fill-opacity="0.22">·</text>
-      <text x="225.5" y="40.7" fill="#CBD5E1" fill-opacity="0.38">+</text>
-      <text x="198.5" y="325.4" class="p-a" fill="#64748B" fill-opacity="0.49">.</text>
-      <text x="302.9" y="90.2" class="p-a" fill="#94A3B8" fill-opacity="0.43">*</text>
-      <text x="84.3" y="159.9" fill="#CBD5E1" fill-opacity="0.29">*</text>
-      <text x="276.6" y="277.9" fill="#CBD5E1" fill-opacity="0.18">+</text>
-      <text x="118.8" y="109.1" fill="#94A3B8" fill-opacity="0.28">+</text>
-      <text x="153.2" y="58.9" class="p-a" fill="#CBD5E1" fill-opacity="0.24">+</text>
-      <text x="239.7" y="272.2" class="p-a" fill="#94A3B8" fill-opacity="0.18">.</text>
-      <text x="211.6" y="55.9" fill="#CBD5E1" fill-opacity="0.34">·</text>
-      <text x="88.2" y="120.2" class="p-a" fill="#64748B" fill-opacity="0.26">+</text>
-      <text x="290.8" y="71.3" fill="#64748B" fill-opacity="0.3">+</text>
-      <text x="234.2" y="297.1" fill="#94A3B8" fill-opacity="0.2">+</text>
-      <text x="129.1" y="302.8" class="p-b" fill="#94A3B8" fill-opacity="0.25">*</text>
-      <text x="280.2" y="311.9" fill="#CBD5E1" fill-opacity="0.22">+</text>
-      <text x="217.7" y="53.1" fill="#CBD5E1" fill-opacity="0.47">·</text>
-      <text x="85.1" y="236.3" fill="#64748B" fill-opacity="0.37">.</text>
-      <text x="172.3" y="289.5" fill="#94A3B8" fill-opacity="0.17">.</text>
-      <text x="78.2" y="179.0" fill="#CBD5E1" fill-opacity="0.32">+</text>
-      <text x="162.6" y="291.6" fill="#64748B" fill-opacity="0.32">+</text>
-      <text x="309.9" y="241.2" fill="#CBD5E1" fill-opacity="0.24">~</text>
-      <text x="281.8" y="289.9" fill="#CBD5E1" fill-opacity="0.44">+</text>
-      <text x="241.6" y="75.2" fill="#64748B" fill-opacity="0.2">+</text>
-      <text x="189.7" y="39.0" fill="#CBD5E1" fill-opacity="0.28">*</text>
-      <text x="139.8" y="64.6" fill="#64748B" fill-opacity="0.27">+</text>
-      <text x="147.1" y="309.4" fill="#64748B" fill-opacity="0.39">+</text>
-      <text x="362.5" y="202.1" class="p-b" fill="#64748B" fill-opacity="0.5">·</text>
-      <text x="246.1" y="53.5" class="p-a" fill="#CBD5E1" fill-opacity="0.4">+</text>
-      <text x="110.0" y="286.8" fill="#94A3B8" fill-opacity="0.42">*</text>
-      <text x="155.2" y="67.1" class="p-b" fill="#64748B" fill-opacity="0.43">.</text>
-      <text x="220.3" y="277.1" fill="#CBD5E1" fill-opacity="0.19">·</text>
-      <text x="253.1" y="68.0" fill="#CBD5E1" fill-opacity="0.47">~</text>
-      <text x="185.9" y="71.5" fill="#64748B" fill-opacity="0.43">+</text>
-      <text x="133.7" y="266.3" fill="#94A3B8" fill-opacity="0.16">·</text>
-      <text x="298.8" y="286.0" class="p-b" fill="#94A3B8" fill-opacity="0.49">+</text>
-      <text x="286.3" y="62.7" class="p-b" fill="#64748B" fill-opacity="0.2">+</text>
-      <text x="314.2" y="281.3" fill="#64748B" fill-opacity="0.18">~</text>
-      <text x="299.6" y="293.4" fill="#94A3B8" fill-opacity="0.37">·</text>
-      <text x="65.4" y="160.5" class="p-a" fill="#64748B" fill-opacity="0.3">+</text>
-      <text x="105.8" y="278.1" class="p-b" fill="#64748B" fill-opacity="0.44">·</text>
-      <text x="138.5" y="70.7" fill="#64748B" fill-opacity="0.21">·</text>
-      <text x="269.9" y="52.5" fill="#64748B" fill-opacity="0.51">~</text>
-      <text x="268.2" y="51.9" class="p-a" fill="#94A3B8" fill-opacity="0.17">~</text>
-      <text x="260.5" y="326.4" fill="#CBD5E1" fill-opacity="0.52">+</text>
-      <text x="335.8" y="213.5" class="p-b" fill="#64748B" fill-opacity="0.47">+</text>
-      <text x="253.6" y="61.3" fill="#64748B" fill-opacity="0.48">~</text>
-      <text x="263.7" y="303.6" fill="#CBD5E1" fill-opacity="0.45">.</text>
-      <text x="179.5" y="307.1" fill="#CBD5E1" fill-opacity="0.27">.</text>
-      <text x="279.9" y="299.2" class="p-b" fill="#64748B" fill-opacity="0.38">·</text>
-      <text x="120.1" y="75.1" fill="#94A3B8" fill-opacity="0.5">*</text>
-      <text x="225.3" y="312.9" fill="#CBD5E1" fill-opacity="0.38">+</text>
-      <text x="135.5" y="267.6" fill="#64748B" fill-opacity="0.2">*</text>
-      <text x="272.0" y="321.4" fill="#64748B" fill-opacity="0.25">+</text>
-      <text x="245.1" y="322.5" fill="#94A3B8" fill-opacity="0.23">~</text>
-      <text x="338.4" y="261.5" class="p-a" fill="#CBD5E1" fill-opacity="0.4">·</text>
-      <text x="194.9" y="106.7" fill="#94A3B8" fill-opacity="0.2">·</text>
-      <text x="248.9" y="56.0" fill="#64748B" fill-opacity="0.36">·</text>
-      <text x="343.8" y="241.9" fill="#64748B" fill-opacity="0.35">~</text>
-      <text x="286.4" y="221.2" fill="#CBD5E1" fill-opacity="0.2">~</text>
-      <text x="286.5" y="288.9" fill="#CBD5E1" fill-opacity="0.28">·</text>
-      <text x="292.7" y="70.6" fill="#64748B" fill-opacity="0.21">.</text>
-      <text x="328.3" y="261.1" fill="#CBD5E1" fill-opacity="0.22">*</text>
-      <text x="264.8" y="85.6" fill="#CBD5E1" fill-opacity="0.21">.</text>
-      <text x="125.0" y="78.8" fill="#64748B" fill-opacity="0.39">.</text>
-      <text x="256.3" y="66.8" fill="#94A3B8" fill-opacity="0.41">+</text>
-      <text x="76.8" y="198.6" fill="#64748B" fill-opacity="0.47">·</text>
-      <text x="127.1" y="276.9" class="p-b" fill="#64748B" fill-opacity="0.2">~</text>
-      <text x="320.1" y="258.9" fill="#94A3B8" fill-opacity="0.25">+</text>
-      <text x="297.2" y="105.9" class="p-b" fill="#94A3B8" fill-opacity="0.2">+</text>
-      <text x="133.5" y="291.7" fill="#94A3B8" fill-opacity="0.26">~</text>
-      <text x="225.3" y="55.5" class="p-a" fill="#64748B" fill-opacity="0.29">·</text>
-      <text x="256.1" y="312.1" fill="#CBD5E1" fill-opacity="0.17">+</text>
-      <text x="78.0" y="207.6" fill="#CBD5E1" fill-opacity="0.28">*</text>
-      <text x="99.8" y="275.9" fill="#CBD5E1" fill-opacity="0.34">·</text>
-      <text x="176.8" y="44.8" fill="#94A3B8" fill-opacity="0.28">·</text>
-      <text x="163.6" y="62.0" fill="#CBD5E1" fill-opacity="0.42">·</text>
-      <text x="72.0" y="163.2" class="p-b" fill="#CBD5E1" fill-opacity="0.21">+</text>
-      <text x="105.8" y="131.9" fill="#94A3B8" fill-opacity="0.27">~</text>
-      <text x="253.4" y="317.3" fill="#CBD5E1" fill-opacity="0.47">~</text>
-      <text x="176.6" y="54.0" fill="#64748B" fill-opacity="0.35">~</text>
-      <text x="82.7" y="219.0" fill="#94A3B8" fill-opacity="0.38">.</text>
-      <text x="187.0" y="331.7" class="p-b" fill="#CBD5E1" fill-opacity="0.44">.</text>
-      <text x="178.3" y="62.3" fill="#CBD5E1" fill-opacity="0.26">.</text>
-      <text x="184.1" y="309.1" fill="#CBD5E1" fill-opacity="0.4">~</text>
-      <text x="258.2" y="327.2" fill="#CBD5E1" fill-opacity="0.21">.</text>
-      <text x="224.0" y="332.6" class="p-a" fill="#94A3B8" fill-opacity="0.39">·</text>
-      <text x="146.1" y="308.0" fill="#CBD5E1" fill-opacity="0.16">*</text>
-      <text x="294.5" y="308.2" fill="#94A3B8" fill-opacity="0.33">~</text>
-      <text x="187.9" y="294.6" fill="#94A3B8" fill-opacity="0.21">+</text>
-      <text x="196.8" y="83.9" fill="#94A3B8" fill-opacity="0.19">*</text>
-      <text x="271.2" y="320.3" fill="#94A3B8" fill-opacity="0.48">.</text>
-      <text x="84.7" y="223.1" class="p-b" fill="#64748B" fill-opacity="0.47">*</text>
-      <text x="265.4" y="52.4" fill="#94A3B8" fill-opacity="0.42">.</text>
-      <text x="250.3" y="46.6" fill="#CBD5E1" fill-opacity="0.38">*</text>
-      <text x="267.3" y="83.6" fill="#94A3B8" fill-opacity="0.17">+</text>
+    <!-- Subtle Night Sky Stars & Shooting Star -->
+    <text x="36"  y="42"  class="ascii-sm star-a" fill="#7DD3FC">*</text>
+    <text x="98"  y="28"  class="ascii-xs star-b" fill="#E2ECEF">+</text>
+    <text x="154" y="64"  class="ascii-xs star-c" fill="#86EFAC">·</text>
+    <text x="412" y="34"  class="ascii-xs star-a" fill="#CBD5E1">*</text>
+    <text x="462" y="62"  class="ascii-xs star-b" fill="#7DD3FC">·</text>
+    <g class="meteor">
+      <line x1="42" y1="36" x2="72" y2="45" stroke="#BAE6FD" stroke-width="1.1" stroke-linecap="round" />
+      <circle cx="72" cy="45" r="1.4" fill="#FFFFFF" />
     </g>
 
-    <!-- Pixel-Diamond Shard Clusters along Sphere Rim -->
-    <g>
-      <rect x="-2.00" y="-2.00" width="4.0" height="4.0" fill="#E2E8F0" fill-opacity="0.4" transform="translate(101.0 111.4) rotate(45)" />
-      <rect x="-1.95" y="-1.95" width="3.9" height="3.9" fill="#CBD5E1" fill-opacity="0.78" transform="translate(85.4 156.0) rotate(45)" />
-      <rect x="-1.55" y="-1.55" width="3.1" height="3.1" fill="#CBD5E1" fill-opacity="0.81" transform="translate(121.6 76.7) rotate(45)" />
-      <rect x="-1.90" y="-1.90" width="3.8" height="3.8" fill="#E2E8F0" fill-opacity="0.56" transform="translate(122.0 74.3) rotate(45)" />
-      <rect x="-1.95" y="-1.95" width="3.9" height="3.9" fill="#94A3B8" fill-opacity="0.56" transform="translate(124.3 74.2) rotate(45)" />
-      <rect x="-1.95" y="-1.95" width="3.9" height="3.9" fill="#CBD5E1" fill-opacity="0.34" transform="translate(73.8 141.9) rotate(45)" />
-      <rect x="-1.95" y="-1.95" width="3.9" height="3.9" fill="#94A3B8" fill-opacity="0.73" transform="translate(87.9 144.9) rotate(45)" />
-      <rect x="-1.65" y="-1.65" width="3.3" height="3.3" fill="#E2E8F0" fill-opacity="0.25" transform="translate(94.1 111.2) rotate(45)" />
-      <rect x="-1.35" y="-1.35" width="2.7" height="2.7" fill="#E2E8F0" fill-opacity="0.84" transform="translate(117.9 72.7) rotate(45)" />
-      <rect x="-1.45" y="-1.45" width="2.9" height="2.9" fill="#CBD5E1" fill-opacity="0.62" transform="translate(150.2 55.5) rotate(45)" />
-      <rect x="-1.75" y="-1.75" width="3.5" height="3.5" fill="#94A3B8" fill-opacity="0.29" transform="translate(81.4 114.2) rotate(45)" />
-      <rect x="-1.80" y="-1.80" width="3.6" height="3.6" fill="#E2E8F0" fill-opacity="0.32" transform="translate(64.3 148.2) rotate(45)" />
-      <rect x="-1.80" y="-1.80" width="3.6" height="3.6" fill="#CBD5E1" fill-opacity="0.47" transform="translate(116.6 67.0) rotate(45)" />
-      <rect x="-1.40" y="-1.40" width="2.8" height="2.8" fill="#E2E8F0" fill-opacity="0.73" transform="translate(101.3 124.2) rotate(45)" />
-      <rect x="-2.15" y="-2.15" width="4.3" height="4.3" fill="#E2E8F0" fill-opacity="0.76" transform="translate(97.0 135.6) rotate(45)" />
-      <rect x="-1.35" y="-1.35" width="2.7" height="2.7" fill="#94A3B8" fill-opacity="0.54" transform="translate(97.4 120.1) rotate(45)" />
-      <rect x="-1.55" y="-1.55" width="3.1" height="3.1" fill="#94A3B8" fill-opacity="0.77" transform="translate(109.7 94.8) rotate(45)" />
-      <rect x="-2.45" y="-2.45" width="4.9" height="4.9" fill="#CBD5E1" fill-opacity="0.79" transform="translate(83.3 141.4) rotate(45)" />
-      <rect x="-1.75" y="-1.75" width="3.5" height="3.5" fill="#CBD5E1" fill-opacity="0.55" transform="translate(114.7 104.9) rotate(45)" />
-      <rect x="-2.40" y="-2.40" width="4.8" height="4.8" fill="#CBD5E1" fill-opacity="0.42" transform="translate(86.3 143.9) rotate(45)" />
-      <rect x="-1.45" y="-1.45" width="2.9" height="2.9" fill="#94A3B8" fill-opacity="0.39" transform="translate(148.5 62.3) rotate(45)" />
-      <rect x="-2.35" y="-2.35" width="4.7" height="4.7" fill="#94A3B8" fill-opacity="0.27" transform="translate(77.1 153.2) rotate(45)" />
-      <rect x="-2.25" y="-2.25" width="4.5" height="4.5" fill="#CBD5E1" fill-opacity="0.58" transform="translate(98.7 85.4) rotate(45)" />
-      <rect x="-2.25" y="-2.25" width="4.5" height="4.5" fill="#E2E8F0" fill-opacity="0.69" transform="translate(73.2 114.5) rotate(45)" />
-      <rect x="-1.70" y="-1.70" width="3.4" height="3.4" fill="#94A3B8" fill-opacity="0.41" transform="translate(114.3 73.2) rotate(45)" />
-      <rect x="-1.40" y="-1.40" width="2.8" height="2.8" fill="#CBD5E1" fill-opacity="0.83" transform="translate(97.4 120.1) rotate(45)" />
-      <rect x="-1.55" y="-1.55" width="3.1" height="3.1" fill="#94A3B8" fill-opacity="0.33" transform="translate(144.6 67.3) rotate(45)" />
-      <rect x="-1.75" y="-1.75" width="3.5" height="3.5" fill="#94A3B8" fill-opacity="0.74" transform="translate(106.1 91.7) rotate(45)" />
-      <rect x="-2.25" y="-2.25" width="4.5" height="4.5" fill="#94A3B8" fill-opacity="0.68" transform="translate(152.7 65.4) rotate(45)" />
-      <rect x="-2.50" y="-2.50" width="5.0" height="5.0" fill="#E2E8F0" fill-opacity="0.57" transform="translate(138.6 79.9) rotate(45)" />
-      <rect x="-1.30" y="-1.30" width="2.6" height="2.6" fill="#94A3B8" fill-opacity="0.24" transform="translate(90.6 95.6) rotate(45)" />
-      <rect x="-1.75" y="-1.75" width="3.5" height="3.5" fill="#94A3B8" fill-opacity="0.61" transform="translate(72.0 130.3) rotate(45)" />
-      <rect x="-1.55" y="-1.55" width="3.1" height="3.1" fill="#94A3B8" fill-opacity="0.19" transform="translate(291.2 307.7) rotate(45)" />
-      <rect x="-1.60" y="-1.60" width="3.2" height="3.2" fill="#BEF264" fill-opacity="0.54" transform="translate(326.4 268.6) rotate(45)" />
-      <rect x="-1.45" y="-1.45" width="2.9" height="2.9" fill="#94A3B8" fill-opacity="0.31" transform="translate(290.9 306.5) rotate(45)" />
-      <rect x="-1.85" y="-1.85" width="3.7" height="3.7" fill="#94A3B8" fill-opacity="0.29" transform="translate(363.7 213.4) rotate(45)" />
-      <rect x="-1.55" y="-1.55" width="3.1" height="3.1" fill="#94A3B8" fill-opacity="0.32" transform="translate(365.8 212.0) rotate(45)" />
-      <rect x="-1.80" y="-1.80" width="3.6" height="3.6" fill="#94A3B8" fill-opacity="0.31" transform="translate(321.2 285.8) rotate(45)" />
-      <rect x="-2.00" y="-2.00" width="4.0" height="4.0" fill="#94A3B8" fill-opacity="0.44" transform="translate(293.7 314.0) rotate(45)" />
-      <rect x="-1.70" y="-1.70" width="3.4" height="3.4" fill="#BEF264" fill-opacity="0.43" transform="translate(356.9 239.9) rotate(45)" />
-      <rect x="-1.95" y="-1.95" width="3.9" height="3.9" fill="#94A3B8" fill-opacity="0.49" transform="translate(291.8 289.0) rotate(45)" />
-      <rect x="-1.80" y="-1.80" width="3.6" height="3.6" fill="#94A3B8" fill-opacity="0.39" transform="translate(347.5 245.2) rotate(45)" />
-      <rect x="-1.85" y="-1.85" width="3.7" height="3.7" fill="#BEF264" fill-opacity="0.31" transform="translate(317.2 291.3) rotate(45)" />
-      <rect x="-1.75" y="-1.75" width="3.5" height="3.5" fill="#BEF264" fill-opacity="0.55" transform="translate(341.7 231.4) rotate(45)" />
+    <!-- Far Jagged Alpine Ridge Silhouette -->
+    <path d="M 0 218 L 44 162 L 86 190 L 142 126 L 194 176 L 252 104 L 310 158 L 368 88 L 424 148 L 492 78 L 548 136 L 614 66 L 672 118 L 748 44 L 814 106 L 876 58 L 940 116 L 940 400 L 0 400 Z" fill="#122634" />
+    <path d="M 44 162 L 86 190 M 142 126 L 194 176 M 252 104 L 310 158 M 368 88 L 424 148 M 492 78 L 548 136 M 614 66 L 672 118 M 748 44 L 814 106 M 876 58 L 940 116" fill="none" stroke="#4B6B7E" stroke-opacity="0.45" stroke-width="0.9" />
+
+    <!-- Stepped Translucent Mist Cloud Bank 1 -->
+    <path d="M 0 230 Q 110 202, 235 224 T 485 206 T 735 220 T 940 198 L 940 400 L 0 400 Z" fill="#1E3C4E" fill-opacity="0.42" />
+
+    <!-- Mid Alpine Peaks (Left/Center Slate Crags) -->
+    <path d="M 0 284 L 56 226 L 112 268 L 178 214 L 244 264 L 320 202 L 386 248 L 456 184 L 520 250 L 520 400 L 0 400 Z" fill="#152E3E" />
+
+    <!-- EMERALD CODE-FILLED RIGHT MOUNTAIN SILHOUETTE -->
+    <path d="M 485 399 L 518 224 L 548 258 L 594 148 L 628 186 L 686 64 L 722 108 L 774 32 L 822 92 L 872 52 L 940 128 L 940 399 Z" fill="#0B1E29" />
+    <path d="M 594 148 L 548 258 M 686 64 L 628 186 M 774 32 L 722 108 M 872 52 L 822 92" fill="none" stroke="#627C8E" stroke-opacity="0.65" stroke-width="1" />
+    <g clip-path="url(#codePeakClip)">
+        <text x="843" y="76" class="code-mtn mtn-code-a" style="animation-delay:0.0s" xml:space="preserve">step(dt);</text>
+        <text x="829" y="88" class="code-mtn mtn-code-b" style="animation-delay:-0.85s" xml:space="preserve">push({x, y});</text>
+        <text x="810" y="100" class="code-mtn mtn-code-a" style="animation-delay:-1.7s" xml:space="preserve">hypot(dx, dy);</text>
+        <text x="796" y="111" class="code-mtn mtn-code-b" style="animation-delay:-2.55s" xml:space="preserve">Math.sin(t * spd);</text>
+        <text x="786" y="121" class="code-mtn mtn-code-a" style="animation-delay:-3.4s" xml:space="preserve">alpha = 1.0 - drift;</text>
+        <text x="495" y="132" class="code-mtn mtn-code-b" style="animation-delay:-4.25s" xml:space="preserve">for (let i = 0; i &lt; count; i++) {  ctx.fillText(glyph, x, y);  const n = Math.random();</text>
+        <text x="495" y="144" class="code-mtn mtn-code-a" style="animation-delay:-5.1s" xml:space="preserve">  ctx.fillText(glyph, x, y);  return Math.max(0, Math.min(1, value));  // stream</text>
+        <text x="495" y="156" class="code-mtn mtn-code-b" style="animation-delay:0.0s" xml:space="preserve">  particles.push({ x, y, vx, vy });  requestAnimationFrame(render);  const alpha = 1;</text>
+        <text x="495" y="168" class="code-mtn mtn-code-a" style="animation-delay:-0.85s" xml:space="preserve">} requestAnimationFrame(render);  local vm = ObsidianVM.hydrate(ops);  JanusGate();</text>
+        <text x="495" y="180" class="code-mtn mtn-code-b" style="animation-delay:-1.7s" xml:space="preserve">while vm.pc &lt;= #ops do  Sentinel.integrity(node.hash, dt);  FuryTank:Solve(dt);</text>
+        <text x="495" y="192" class="code-mtn mtn-code-a" style="animation-delay:-2.55s" xml:space="preserve">const color = [r, g, b, alpha];  if (pointer.down) draw(x, y);  canvas.width = w;</text>
+        <text x="495" y="204" class="code-mtn mtn-code-b" style="animation-delay:-3.4s" xml:space="preserve">const brightness = sample(x, y);  ctx.fillText(glyph, x, y);  particles.forEach(s);</text>
+        <text x="495" y="216" class="code-mtn mtn-code-a" style="animation-delay:-4.25s" xml:space="preserve">await sql.ExecuteAsync(cmd, ct);  return Math.max(0, sync - drift);  // ready</text>
+        <text x="495" y="228" class="code-mtn mtn-code-b" style="animation-delay:-5.1s" xml:space="preserve">const wave = Math.sin(time * 0.0014);  ctx.globalAlpha = 1.0 - edgeFalloff;</text>
+        <text x="495" y="240" class="code-mtn mtn-code-a" style="animation-delay:0.0s" xml:space="preserve">particles.push({ x, y, vx, vy });  const len = Math.hypot(dx, dy);  render();</text>
+        <text x="495" y="252" class="code-mtn mtn-code-b" style="animation-delay:-0.85s" xml:space="preserve">ctx.fillText(glyph, x, y);  if (state.active) update(dt);  Math.min(1, v);</text>
+        <text x="495" y="264" class="code-mtn mtn-code-a" style="animation-delay:-1.7s" xml:space="preserve">for (let i = 0; i &lt; count; i++) {  const noise = Math.random() * 0.5;  draw();</text>
+        <text x="495" y="276" class="code-mtn mtn-code-b" style="animation-delay:-2.55s" xml:space="preserve">local op = ops[vm.pc];  JanusGate:resolve(op, ctx);  ObsidianVM.step(vm);</text>
+        <text x="495" y="288" class="code-mtn mtn-code-a" style="animation-delay:-3.4s" xml:space="preserve">requestAnimationFrame(render);  ctx.fillText(glyph, x, y);  particles.push({});</text>
+        <text x="495" y="300" class="code-mtn mtn-code-b" style="animation-delay:-4.25s" xml:space="preserve">const s = Math.sin(time * speed);  return Math.max(0, Math.min(1, value));</text>
+        <text x="495" y="312" class="code-mtn mtn-code-a" style="animation-delay:-5.1s" xml:space="preserve">await sql.ExecuteAsync(cmd, ct);  Sentinel.verify(hash);  FuryTank.aim(dt);</text>
+        <text x="495" y="324" class="code-mtn mtn-code-b" style="animation-delay:0.0s" xml:space="preserve">const color = [r, g, b, alpha];  ctx.globalAlpha = 1.0 - drift;  update();</text>
+        <text x="495" y="336" class="code-mtn mtn-code-a" style="animation-delay:-0.85s" xml:space="preserve">particles.push({ x, y, vx, vy });  ctx.fillText(glyph, x, y);  render();</text>
+        <text x="495" y="352" class="code-mtn mtn-code-b" style="animation-delay:-1.7s" xml:space="preserve">const alpha = 1.0 - edgeFalloff;  ctx.fillText(glyph, x, y);</text>
+        <text x="495" y="364" class="code-mtn mtn-code-a" style="animation-delay:-2.55s" xml:space="preserve">particles.forEach(step);  requestAnimationFrame(render);</text>
+        <text x="495" y="376" class="code-mtn mtn-code-b" style="animation-delay:-3.4s" xml:space="preserve">Math.min(1, Math.max(0, value));  const len = Math.hypot(dx, dy);</text>
+        <text x="495" y="388" class="code-mtn mtn-code-a" style="animation-delay:-4.25s" xml:space="preserve">ctx.fillText(glyph, x, y);  particles.push({ x, y, vx, vy });</text>
     </g>
 
-    <!-- =================================================================== -->
-    <!-- ARTICULATED MONOCHROME/SLATE ASCII WHALE (centered inside sphere)   -->
-    <!-- =================================================================== -->
-    <g transform="translate(214, 198)">
-      <g class="whale-swim">
-        <!-- Typographic Blowhole Spout (synced to swim crest) -->
-        <g transform="translate(-62, -88)">
-          <g class="spout-core">
-            <text x="-3.5" y="-8"  class="mono-sm" fill="#CBD5E1">:</text>
-            <text x="-3.5" y="-20" class="mono-sm" fill="#F8FAFC">|</text>
-          </g>
-          <text x="-3" y="0" class="mono-xs drop-c1" fill="#F8FAFC">*</text>
-          <text x="-3" y="0" class="mono-xs drop-l1" fill="#E2E8F0">o</text>
-          <text x="-3" y="0" class="mono-xs drop-l2" fill="#94A3B8">~</text>
-          <text x="-3" y="0" class="mono-xs drop-r1" fill="#E2E8F0">o</text>
-          <text x="-3" y="0" class="mono-xs drop-r2" fill="#94A3B8">~</text>
-        </g>
+    <!-- Drifting Translucent Valley Mist Veils -->
+    <path class="mist-drift-a" d="M -30 296 Q 120 268, 280 290 T 620 278 T 970 292 L 970 400 L -30 400 Z" fill="#2A4A5E" fill-opacity="0.34" />
+    <path class="mist-drift-b" d="M -30 332 Q 160 308, 340 326 T 700 314 T 970 330 L 970 400 L -30 400 Z" fill="#3B5E73" fill-opacity="0.22" />
 
-        <!-- Articulated Tail Flukes -->
-        <g transform="translate(45, -4)">
-          <g class="whale-tail">
-          <text x="-241" y="-88" class="mono" xml:space="preserve"><tspan fill="#F8FAFC">                                     </tspan><tspan fill="#F8FAFC">.::.     .::.</tspan></text>
-          <text x="-241" y="-74" class="mono" xml:space="preserve"><tspan fill="#E2E8F0">                                   </tspan><tspan fill="#F8FAFC">.######.</tspan><tspan fill="#E2E8F0"> </tspan><tspan fill="#F8FAFC">.######.</tspan></text>
-          <text x="-241" y="-60" class="mono" xml:space="preserve"><tspan fill="#CBD5E1">                                  </tspan><tspan fill="#E2E8F0">#########</tspan><tspan fill="#CBD5E1">#########</tspan></text>
-          <text x="-241" y="-46" class="mono" xml:space="preserve"><tspan fill="#94A3B8">                                   </tspan><tspan fill="#CBD5E1">########</tspan><tspan fill="#94A3B8">########</tspan></text>
-          <text x="-241" y="-32" class="mono" xml:space="preserve"><tspan fill="#64748B">                                    </tspan><tspan fill="#94A3B8">#######</tspan><tspan fill="#64748B">#######</tspan></text>
-          <text x="-241" y="-18" class="mono" xml:space="preserve"><tspan fill="#64748B">                                     </tspan><tspan fill="#64748B">############</tspan></text>
-          <text x="-241" y="-4" class="mono" xml:space="preserve"><tspan fill="#4D6379">                                    </tspan><tspan fill="#4D6379">.###########</tspan></text>
-          </g>
-        </g>
+    <!-- Foreground Left Alpine Cliff Ledge (Frieren Stands Here) -->
+    <path d="M 0 368 L 54 360 L 138 364 L 210 374 L 240 388 L 258 400 L 0 400 Z" fill="#0A1822" />
+    <path d="M 0 368 L 54 360 L 138 364 L 210 374 L 240 388" fill="none" stroke="#3D5D70" stroke-width="1" />
 
-        <!-- Main Whale Body -->
-        <text x="-196" y="-78" class="mono" xml:space="preserve"><tspan fill="#CBD5E1">             </tspan><tspan fill="#F8FAFC">_.##########._</tspan></text>
-        <text x="-196" y="-64" class="mono" xml:space="preserve"><tspan fill="#CBD5E1">          </tspan><tspan fill="#F8FAFC">.####</tspan><tspan fill="#CBD5E1">###########</tspan><tspan fill="#94A3B8">###.</tspan></text>
-        <text x="-196" y="-50" class="mono" xml:space="preserve"><tspan fill="#94A3B8">        </tspan><tspan fill="#E2E8F0">.###</tspan><tspan fill="#94A3B8">################</tspan><tspan fill="#64748B">###.</tspan></text>
-        <text x="-196" y="-36" class="mono" xml:space="preserve"><tspan fill="#94A3B8">       </tspan><tspan fill="#CBD5E1">######</tspan><tspan fill="#F8FAFC">.----.</tspan><tspan fill="#64748B">##############</tspan></text>
-        <text x="-196" y="-22" class="mono eye-open" xml:space="preserve"><tspan fill="#94A3B8">      </tspan><tspan fill="#94A3B8">######</tspan><tspan fill="#F8FAFC">( </tspan><tspan fill="#FFFFFF">(@@)</tspan><tspan fill="#F8FAFC"> )</tspan><tspan fill="#64748B">##############</tspan></text>
-        <text x="-196" y="-22" class="mono eye-blink" xml:space="preserve"><tspan fill="#94A3B8">      </tspan><tspan fill="#94A3B8">######</tspan><tspan fill="#CBD5E1">( </tspan><tspan fill="#94A3B8">(--)</tspan><tspan fill="#CBD5E1"> )</tspan><tspan fill="#64748B">##############</tspan></text>
-        <text x="-196" y="-8" class="mono" xml:space="preserve"><tspan fill="#64748B">      </tspan><tspan fill="#94A3B8">#######</tspan><tspan fill="#F8FAFC">`----'</tspan><tspan fill="#5A728A">################</tspan></text>
-        <text x="-196" y="6" class="mono" xml:space="preserve"><tspan fill="#64748B">      </tspan><tspan fill="#64748B">%%%%%%%%%%%%%%%%%%%%</tspan><tspan fill="#4D6379">%%%%%%%%%%'%%%%%%%%%%</tspan></text>
-        <text x="-196" y="20" class="mono" xml:space="preserve"><tspan fill="#4D6379">       </tspan><tspan fill="#64748B">%%%%%%</tspan><tspan fill="#E2E8F0">---..</tspan><tspan fill="#3F5368">%%%%%%%%%%%%%%%%%%%%%%%</tspan><tspan fill="#4D6379">%%%%%</tspan></text>
-        <text x="-196" y="34" class="mono" xml:space="preserve"><tspan fill="#3F5368">        </tspan><tspan fill="#4D6379">'%%%`</tspan><tspan fill="#3F5368">     </tspan><tspan fill="#E2E8F0">`---.</tspan><tspan fill="#3F5368">%%%%%%%%%%%%%%%%%%%%%'</tspan></text>
-        <text x="-196" y="48" class="mono" xml:space="preserve"><tspan fill="#3F5368">          </tspan><tspan fill="#3F5368">'******.</tspan><tspan fill="#314253">     </tspan><tspan fill="#314253">`*****************</tspan><tspan fill="#3F5368">'</tspan></text>
-        <text x="-196" y="62" class="mono" xml:space="preserve"><tspan fill="#314253">            </tspan><tspan fill="#314253">'*********.</tspan><tspan fill="#314253">   </tspan><tspan fill="#263544">.************'</tspan></text>
-        <text x="-196" y="76" class="mono" xml:space="preserve"><tspan fill="#263544">               </tspan><tspan fill="#263544">'*******'.'**********'</tspan></text>
-        <text x="-196" y="90" class="mono" xml:space="preserve"><tspan fill="#1E2A36">                       </tspan><tspan fill="#1E2A36">'***'</tspan></text>
+    <!-- Subtle Architectural Framing Line -->
+    <line x1="490" y1="22" x2="490" y2="378" stroke="#1E3849" stroke-opacity="0.55" stroke-width="1" />
+    <text x="490" y="25" class="ascii-xs" text-anchor="middle" fill="#4B6B7E">+</text>
+    <text x="490" y="381" class="ascii-xs" text-anchor="middle" fill="#4B6B7E">+</text>
+
+    <!-- =================================================================== -->
+    <!-- LEFT SCENIC VISTA: COHESIVE ALPINE-INK FRIEREN + ASCII WHALE        -->
+    <!-- =================================================================== -->
+    <g clip-path="url(#leftClip)">
+      <!-- Floating Mana Petals / Motes Rising From Staff & Valley -->
+      <text x="38"  y="162" class="ascii-sm petal-a" fill="#86EFAC">*</text>
+      <text x="72"  y="142" class="ascii-xs petal-b" fill="#7DD3FC">+</text>
+      <text x="196" y="218" class="ascii-xs petal-c" fill="#F8FAFC">·</text>
+      <text x="234" y="254" class="ascii-sm petal-d" fill="#86EFAC">*</text>
+      <text x="394" y="226" class="ascii-xs petal-a" fill="#7DD3FC">+</text>
+
+      <!-- Subtle Mist & Engine Wisps Nestled Along Valley Fog -->
+      <text x="234" y="242" class="ascii-xs mist-drift-a" fill="#627C8E" fill-opacity="0.68" xml:space="preserve">~   ·    -   ~     ·   -    ~  ·  ~</text>
+      <text x="260" y="264" class="ascii-xs code-wisp" fill="#86EFAC" xml:space="preserve">// ObsidianVM.step(vm);</text>
+      <text x="244" y="284" class="ascii-xs code-wisp-b" fill="#7DD3FC" xml:space="preserve">// JanusGate:resolve(op, ctx);</text>
+      <text x="230" y="298" class="ascii-xs mist-drift-b" fill="#4B6B7E" fill-opacity="0.72" xml:space="preserve">·  ~    -     ·  ~    ·     -   ~   ·</text>
+
+      <!-- ================================================================= -->
+      <!-- ARTICULATED ASCII WHALE IN UPPER SKY-SEA (x=192..485, y=44..174)  -->
+      <!-- ================================================================= -->
+      <g transform="translate(338.0, 112.0)">
+        <g class="whale-swim">
+          <!-- Blowhole Spout Fountain -->
+          <g transform="translate(-68.6, -62.0)">
+            <g class="spout-jet">
+              <text x="-2.5" y="-6"  class="ascii-xs" fill="#86EFAC">:</text>
+              <text x="-2.5" y="-15" class="ascii-xs" fill="#BAE6FD">|</text>
+            </g>
+            <text x="-2.5" y="0" class="ascii-xs drop-c"  fill="#F8FAFC">*</text>
+            <text x="-2.5" y="0" class="ascii-xs drop-l1" fill="#BAE6FD">o</text>
+            <text x="-2.5" y="0" class="ascii-xs drop-l2" fill="#86EFAC">~</text>
+            <text x="-2.5" y="0" class="ascii-xs drop-r1" fill="#BAE6FD">o</text>
+            <text x="-2.5" y="0" class="ascii-xs drop-r2" fill="#86EFAC">~</text>
+          </g>
+
+          <!-- Articulated Tail Fluke -->
+          <g transform="translate(47.4, 17.0)">
+            <g class="whale-tail">
+          <text x="5.5" y="-85.0" class="whale" xml:space="preserve"><tspan fill="#F8FAFC">.-.        .-.</tspan></text>
+          <text x="-5.5" y="-75.0" class="whale" xml:space="preserve"><tspan fill="#BAE6FD">.'</tspan><tspan fill="#86EFAC">###</tspan><tspan fill="#BAE6FD">'.</tspan><tspan fill="#F8FAFC">    </tspan><tspan fill="#BAE6FD">.'</tspan><tspan fill="#86EFAC">###</tspan><tspan fill="#BAE6FD">'.</tspan></text>
+          <text x="-11.0" y="-65.0" class="whale" xml:space="preserve"><tspan fill="#7DD3FC">/</tspan><tspan fill="#60A5FA">#######</tspan><tspan fill="#7DD3FC">\  /</tspan><tspan fill="#60A5FA">#######</tspan><tspan fill="#7DD3FC">\</tspan></text>
+          <text x="-11.0" y="-55.0" class="whale" xml:space="preserve"><tspan fill="#60A5FA">\</tspan><tspan fill="#3B82F6">########</tspan><tspan fill="#60A5FA">\/</tspan><tspan fill="#3B82F6">########</tspan><tspan fill="#60A5FA">/</tspan></text>
+          <text x="-5.5" y="-45.0" class="whale" xml:space="preserve"><tspan fill="#60A5FA">'.</tspan><tspan fill="#3B82F6">##############</tspan><tspan fill="#60A5FA">.'</tspan></text>
+          <text x="5.5" y="-35.0" class="whale" xml:space="preserve"><tspan fill="#60A5FA">'.</tspan><tspan fill="#3B82F6">##########</tspan><tspan fill="#60A5FA">.'</tspan></text>
+          <text x="16.6" y="-25.0" class="whale" xml:space="preserve"><tspan fill="#60A5FA">'.</tspan><tspan fill="#3B82F6">######</tspan><tspan fill="#60A5FA">.'</tspan></text>
+          <text x="16.6" y="-15.0" class="whale" xml:space="preserve"><tspan fill="#60A5FA">_.'</tspan><tspan fill="#3B82F6">####</tspan><tspan fill="#60A5FA">.'</tspan></text>
+          <text x="-5.5" y="-5.0" class="whale" xml:space="preserve"><tspan fill="#60A5FA">'--/</tspan><tspan fill="#3B82F6">#######</tspan><tspan fill="#60A5FA">/</tspan></text>
+          <text x="-5.5" y="5.0" class="whale" xml:space="preserve"><tspan fill="#3B82F6">########</tspan><tspan fill="#60A5FA">/'</tspan></text>
+          <text x="-5.5" y="15.0" class="whale" xml:space="preserve"><tspan fill="#3B82F6">#######</tspan><tspan fill="#60A5FA">'</tspan></text>
+            </g>
+          </g>
+
+          <!-- Whale Body -->
+        <text x="-107.2" y="-58.0" class="whale" xml:space="preserve"><tspan fill="#F8FAFC">_.-----------._</tspan></text>
+        <text x="-123.8" y="-48.0" class="whale" xml:space="preserve"><tspan fill="#F8FAFC">.-'</tspan><tspan fill="#BAE6FD">  .</tspan><tspan fill="#86EFAC">############</tspan><tspan fill="#F8FAFC">'-.</tspan></text>
+        <text x="-134.8" y="-38.0" class="whale" xml:space="preserve"><tspan fill="#BAE6FD">.'</tspan><tspan fill="#7DD3FC">  .</tspan><tspan fill="#60A5FA">##################</tspan><tspan fill="#BAE6FD">'.</tspan></text>
+        <text x="-140.3" y="-28.0" class="whale" xml:space="preserve"><tspan fill="#BAE6FD">/</tspan><tspan fill="#60A5FA">   ######################</tspan><tspan fill="#7DD3FC">.</tspan></text>
+        <text x="-145.8" y="-18.0" class="whale" xml:space="preserve"><tspan fill="#7DD3FC">;</tspan><tspan fill="#3B82F6">   ######  </tspan><tspan fill="#E2ECEF">.---.</tspan><tspan fill="#3B82F6">   ########</tspan><tspan fill="#60A5FA">.</tspan></text>
+        <text x="-145.8" y="-8.0" class="whale eye-open" xml:space="preserve"><tspan fill="#7DD3FC">|</tspan><tspan fill="#3B82F6">  ######  </tspan><tspan fill="#E2ECEF">( </tspan><tspan fill="#FFFFFF">(@)</tspan><tspan fill="#E2ECEF"> )</tspan><tspan fill="#3B82F6">  #########</tspan><tspan fill="#60A5FA">.</tspan></text>
+        <text x="-145.8" y="-8.0" class="whale eye-blink" xml:space="preserve"><tspan fill="#7DD3FC">|</tspan><tspan fill="#3B82F6">  ######  </tspan><tspan fill="#94A3B8">( </tspan><tspan fill="#6EE7B7">(-)</tspan><tspan fill="#94A3B8"> )</tspan><tspan fill="#3B82F6">  #########</tspan><tspan fill="#60A5FA">.</tspan></text>
+        <text x="-145.8" y="2.0" class="whale" xml:space="preserve"><tspan fill="#60A5FA">|</tspan><tspan fill="#3B82F6">  ######   </tspan><tspan fill="#E2ECEF">`---'</tspan><tspan fill="#3B82F6">   ##########</tspan><tspan fill="#60A5FA">.___</tspan></text>
+        <text x="-145.8" y="12.0" class="whale" xml:space="preserve"><tspan fill="#60A5FA">;</tspan><tspan fill="#3B82F6">   ##############################</tspan><tspan fill="#60A5FA">'-</tspan></text>
+        <text x="-140.3" y="22.0" class="whale" xml:space="preserve"><tspan fill="#7DD3FC">\</tspan><tspan fill="#E2ECEF">   `~---..____</tspan><tspan fill="#3B82F6">####################</tspan></text>
+        <text x="-134.8" y="32.0" class="whale" xml:space="preserve"><tspan fill="#BAE6FD">'.</tspan><tspan fill="#E2ECEF">     `======`---.._____</tspan><tspan fill="#3B82F6">#########</tspan></text>
+        <text x="-123.8" y="42.0" class="whale" xml:space="preserve"><tspan fill="#BAE6FD">'-._</tspan><tspan fill="#7DD3FC">    `====\ </tspan><tspan fill="#6EE7B7">`\=================='</tspan></text>
+        <text x="-101.7" y="52.0" class="whale" xml:space="preserve"><tspan fill="#7DD3FC">`'--..____\</tspan><tspan fill="#6EE7B7">  `\_____...-------''</tspan></text>
+        <text x="-41.0" y="62.0" class="whale" xml:space="preserve"><tspan fill="#BAE6FD">'---'</tspan></text>
+        </g>
       </g>
-    </g>
 
-    <!-- Subtle Whisper-Thin ASCII Tide Lines beneath the Whale -->
-    <g clip-path="url(#tideClip)" opacity="0.34">
-      <text x="10" y="319" class="tide-1 mono-xs" fill="#64748B" xml:space="preserve">~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~</text>
-      <text x="10" y="332" class="tide-2 mono-xs" fill="#475569" xml:space="preserve">.   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~   ·   ~   .   ~</text>
+      <!-- ================================================================= -->
+      <!-- ANIME-ACCURATE FRONT-3/4 FRIEREN IN ALPINE MOONLIGHT STYLE        -->
+      <!-- ================================================================= -->
+      <g transform="translate(16, 148)">
+        <!-- Back & Outer Fluffy Silver Twintails (curving gracefully outward from behind ears) -->
+        <g transform="translate(86, 102)">
+          <g class="tail-sway-l">
+            <path d="M 0 0 C -18 8, -32 32, -33 66 C -34 94, -26 122, -16 144 C -15 128, -14 114, -12 100 C -17 116, -21 130, -25 138 C -23 114, -20 88, -16 62 C -12 36, -5 16, 5 6 Z" fill="#C4D4DF" stroke="#334E60" stroke-width="0.75" stroke-linejoin="round" />
+            <path d="M -6 14 C -20 34, -27 62, -25 94 C -24 110, -22 124, -20 132" fill="none" stroke="#F8FAFC" stroke-width="1.0" stroke-opacity="0.82" stroke-linecap="round" />
+            <path d="M -2 24 C -12 46, -15 74, -13 102" fill="none" stroke="#7A94A3" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round" />
+          </g>
+        </g>
+
+        <g transform="translate(142, 102)">
+          <g class="tail-sway-r">
+            <path d="M 0 0 C 18 8, 32 32, 33 66 C 34 94, 26 122, 16 144 C 15 128, 14 114, 12 100 C 17 116, 21 130, 25 138 C 23 114, 20 88, 16 62 C 12 36, 5 16, -5 6 Z" fill="#C4D4DF" stroke="#334E60" stroke-width="0.75" stroke-linejoin="round" />
+            <path d="M 6 14 C 20 34, 27 62, 25 94 C 24 110, 22 124, 20 132" fill="none" stroke="#F8FAFC" stroke-width="1.0" stroke-opacity="0.82" stroke-linecap="round" />
+            <path d="M 2 24 C 12 46, 15 74, 13 102" fill="none" stroke="#7A94A3" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round" />
+          </g>
+        </g>
+
+        <!-- Subtle Back-Hair Shadow Behind Neck -->
+        <path d="M 92 104 C 90 122, 95 134, 104 142 L 124 142 C 133 134, 138 122, 136 104 Z" fill="#7A94A3" />
+
+        <!-- Upper Body, Dark Code-Textured Coat, White-and-Gold Mantle, Scarf & Face -->
+        <g class="frieren-breathe">
+          <!-- Dark Alpine Coat Skirt -->
+          <path d="M 80 158 L 62 254 L 166 254 L 148 158 Z" fill="#0B1E29" stroke="#2B485B" stroke-width="0.9" stroke-linejoin="round" />
+          <!-- Coat Center Pleat & Moonlight Rim Edges (painted cleanly beneath subtle cloak code) -->
+          <path d="M 105 162 L 114 254 L 123 162 Z" fill="#112735" />
+          <path d="M 96 172 L 88 254 M 132 172 L 140 254" fill="none" stroke="#1E3849" stroke-width="0.9" />
+          <path d="M 80 160 L 63 254 M 148 160 L 165 254" fill="none" stroke="#627C8E" stroke-opacity="0.55" stroke-width="0.9" />
+          <line x1="114" y1="168" x2="114" y2="254" stroke="#3D5D70" stroke-width="0.8" stroke-opacity="0.5" />
+          <g clip-path="url(#frierenCloakClip)">
+            <text x="88" y="202" class="cloak-code" xml:space="preserve">emit(glyph);</text>
+            <text x="86" y="213" class="cloak-code" xml:space="preserve">arc = sin(t);</text>
+            <text x="88" y="224" class="cloak-code" xml:space="preserve">sync(0x4f);</text>
+            <text x="88" y="235" class="cloak-code" xml:space="preserve">step(aura);</text>
+            <text x="88" y="246" class="cloak-code" xml:space="preserve">seek(ctx);</text>
+          </g>
+
+          <!-- Signature White-Silver Shoulder Capelet with Muted Champagne-Gold Trim -->
+          <path d="M 94 142 C 80 147, 70 155, 66 169 C 82 178, 102 180, 114 178 C 126 180, 146 178, 162 169 C 158 155, 148 147, 134 142 Z" fill="#DCE6EC" stroke="#334E60" stroke-width="0.75" stroke-linejoin="round" />
+          <path d="M 79 152 C 76 159, 75 165, 76 171 M 149 152 C 152 159, 153 165, 152 171" fill="none" stroke="#94ADB8" stroke-width="0.9" stroke-linecap="round" />
+          <path d="M 67 167 C 82 175, 102 177, 114 175 C 126 177, 146 175, 161 167" fill="none" stroke="#C8A96A" stroke-width="1.7" stroke-linecap="round" />
+          <polygon points="114,154 118.5,160.5 114,167 109.5,160.5" fill="#D4B77A" stroke="#475569" stroke-width="0.75" />
+          <circle cx="114" cy="160.5" r="1.5" fill="#6EE7B7" />
+
+          <!-- Fluttering Scarf Tail -->
+          <g transform="translate(120, 144)">
+            <g class="scarf-sway">
+              <path d="M 0 0 C 10 10, 18 24, 21 40 C 14 42, 7 38, 2 30 C -1 19, -3 10, -4 4 Z" fill="#E2ECEF" stroke="#334E60" stroke-width="0.75" stroke-linejoin="round" />
+              <line x1="3" y1="18" x2="14" y2="25" stroke="#839AA6" stroke-width="0.85" />
+              <line x1="6" y1="26" x2="17" y2="33" stroke="#839AA6" stroke-width="0.85" />
+            </g>
+          </g>
+
+          <!-- Thick Cozy Folded Scarf Collar -->
+          <path d="M 94 128 C 91 138, 96 149, 114 149 C 132 149, 137 138, 134 128 C 125 133, 103 133, 94 128 Z" fill="#E6EFF4" stroke="#334E60" stroke-width="0.75" stroke-linejoin="round" />
+          <path d="M 97 137 C 107 141, 121 141, 131 137" fill="none" stroke="#94ADB8" stroke-width="0.95" stroke-linecap="round" />
+
+          <!-- Slender Neck & Chin Shadow -->
+          <path d="M 108 122 L 108 133 C 112 135, 116 135, 120 133 L 120 122 Z" fill="#DCE6EC" />
+          <path d="M 108 123 C 112 128, 116 128, 120 123 L 120 129 C 116 131, 112 131, 108 129 Z" fill="#A8BCC7" />
+
+          <!-- Long Horizontal Pointed Elf Ears -->
+          <path d="M 90 102 C 79 100, 68 101, 58 104 C 66 109, 77 112, 90 111 Z" fill="#DCE6EC" stroke="#334E60" stroke-width="0.75" stroke-linejoin="round" />
+          <path d="M 65 104 C 73 105, 81 106, 87 107" fill="none" stroke="#94ADB8" stroke-width="0.8" stroke-linecap="round" />
+          <path d="M 138 102 C 149 100, 160 101, 170 104 C 162 109, 151 112, 138 111 Z" fill="#DCE6EC" stroke="#334E60" stroke-width="0.75" stroke-linejoin="round" />
+          <path d="M 163 104 C 155 105, 147 106, 141 107" fill="none" stroke="#94ADB8" stroke-width="0.8" stroke-linecap="round" />
+
+          <!-- Soft Anime Face Contour -->
+          <path d="M 89 90 C 88 105, 91 117, 101 124 C 107 127.5, 111 128.5, 114 128.5 C 117 128.5, 121 127.5, 127 124 C 137 117, 140 105, 139 90 Z" fill="#E4ECF0" stroke="#334E60" stroke-width="0.75" stroke-linejoin="round" />
+          <path d="M 90 92 C 98 102, 130 102, 138 92 L 137 86 L 91 86 Z" fill="#B2C4CF" fill-opacity="0.52" />
+
+          <!-- Calm, Half-Lidded Frieren Anime Eyes -->
+          <g class="eye-open">
+            <path d="M 94.0 102.5 C 97.5 100.8, 103.5 101.0, 106.0 103.2 C 105.4 108.4, 102.0 109.8, 98.8 109.5 C 95.8 109.2, 94.2 106.5, 94.0 102.5 Z" fill="#F8FAFC" />
+            <g clip-path="url(#eyeClipL)">
+              <rect x="93" y="100" width="14" height="3.0" fill="#B8C8D2" fill-opacity="0.7" />
+              <ellipse cx="100.4" cy="105.2" rx="3.8" ry="4.5" fill="#34D399" />
+              <rect x="96.0" y="100.5" width="9.0" height="4.8" fill="#065F46" fill-opacity="0.80" />
+              <ellipse cx="100.5" cy="105.3" rx="1.6" ry="2.0" fill="#091721" />
+              <path d="M 98.2 108.0 Q 100.4 109.2, 102.6 107.9" fill="none" stroke="#A7F3D0" stroke-width="1.0" stroke-linecap="round" />
+              <circle cx="98.4" cy="103.8" r="1.2" fill="#FFFFFF" />
+              <circle cx="102.0" cy="107.0" r="0.55" fill="#FFFFFF" />
+            </g>
+            <path d="M 92.6 102.8 C 96.5 100.4, 103.2 100.6, 106.4 103.2" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M 94.5 99.6 Q 99.8 98.4, 104.8 99.8" fill="none" stroke="#7A94A3" stroke-width="0.6" stroke-linecap="round" />
+            <path d="M 96.5 109.5 Q 100.5 110.2, 104.0 109.2" fill="none" stroke="#627C8E" stroke-width="0.7" stroke-linecap="round" />
+
+            <path d="M 122.0 103.2 C 124.5 101.0, 130.5 100.8, 134.0 102.5 C 133.8 106.5, 132.2 109.2, 129.2 109.5 C 126.0 109.8, 122.6 108.4, 122.0 103.2 Z" fill="#F8FAFC" />
+            <g clip-path="url(#eyeClipR)">
+              <rect x="121" y="100" width="14" height="3.0" fill="#B8C8D2" fill-opacity="0.7" />
+              <ellipse cx="127.6" cy="105.2" rx="3.8" ry="4.5" fill="#34D399" />
+              <rect x="123.0" y="100.5" width="9.0" height="4.8" fill="#065F46" fill-opacity="0.80" />
+              <ellipse cx="127.5" cy="105.3" rx="1.6" ry="2.0" fill="#091721" />
+              <path d="M 125.4 107.9 Q 127.6 109.2, 129.8 108.0" fill="none" stroke="#A7F3D0" stroke-width="1.0" stroke-linecap="round" />
+              <circle cx="125.8" cy="103.8" r="1.2" fill="#FFFFFF" />
+              <circle cx="129.2" cy="107.0" r="0.55" fill="#FFFFFF" />
+            </g>
+            <path d="M 121.6 103.2 C 124.8 100.6, 131.5 100.4, 135.4 102.8" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M 123.2 99.8 Q 128.2 98.4, 133.5 99.6" fill="none" stroke="#7A94A3" stroke-width="0.6" stroke-linecap="round" />
+            <path d="M 124.0 109.2 Q 127.5 110.2, 131.5 109.5" fill="none" stroke="#627C8E" stroke-width="0.7" stroke-linecap="round" />
+          </g>
+          <g class="eye-blink">
+            <path d="M 93.2 104.2 Q 99.8 106.5, 106.0 104.2" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M 122.0 104.2 Q 128.2 106.5, 134.8 104.2" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round" />
+          </g>
+
+          <!-- Delicate Brows, Minimal Dot Nose & Calm Serene Mouth -->
+          <path d="M 94.8 97.4 Q 100.0 95.8, 105.2 97.0" fill="none" stroke="#475569" stroke-width="0.9" stroke-linecap="round" />
+          <path d="M 122.8 97.0 Q 128.0 95.8, 133.2 97.4" fill="none" stroke="#475569" stroke-width="0.9" stroke-linecap="round" />
+          <circle cx="114.2" cy="114.5" r="0.75" fill="#7A94A3" />
+          <path d="M 111.5 120.5 Q 114.0 121.3, 116.5 120.5" fill="none" stroke="#475569" stroke-width="0.95" stroke-linecap="round" />
+
+          <!-- Signature Silver-White Crown Hair, Center-Parted Bangs & Cheek Locks -->
+          <path d="M 85 102 C 83 84, 94 70, 114 70 C 134 70, 145 84, 143 102 C 141 114, 138 124, 135 130 C 136 116, 137 102, 134 93 C 130 98, 127 101, 124 102 C 124 96, 122 90, 119 88 C 117 94, 115 99, 114 101 C 113 99, 111 94, 109 88 C 106 90, 104 96, 104 102 C 101 101, 98 98, 94 93 C 91 102, 92 116, 93 130 C 90 124, 87 114, 85 102 Z" fill="#DCE6EC" stroke="#334E60" stroke-width="0.75" stroke-linejoin="round" />
+          <path d="M 114 70.5 L 114 86" fill="none" stroke="#627C8E" stroke-width="0.8" />
+          <path d="M 94 80 C 103 74, 125 74, 134 80" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-opacity="0.9" stroke-linecap="round" />
+          <path d="M 97 80 C 91 90, 89 102, 90 116 M 131 80 C 137 90, 139 102, 138 116" fill="none" stroke="#94ADB8" stroke-width="0.8" stroke-linecap="round" />
+          <!-- Sleek Tilted Hair Ties Tucked Behind Ears -->
+          <rect x="82.5" y="99.5" width="4.2" height="4.8" rx="1.6" transform="rotate(-14, 84.6, 102)" fill="#1E3849" stroke="#D4B77A" stroke-width="0.8" />
+          <rect x="141.3" y="99.5" width="4.2" height="4.8" rx="1.6" transform="rotate(14, 143.4, 102)" fill="#1E3849" stroke="#D4B77A" stroke-width="0.8" />
+
+          <!-- Slender Left Sleeve & Hand Gripping Angled Crescent Staff -->
+          <path d="M 76 164 C 66 171, 56 178, 46 181 L 47 190 C 60 189, 73 183, 84 174 Z" fill="#DCE6EC" stroke="#334E60" stroke-width="0.75" stroke-linejoin="round" />
+          <path d="M 46 181 L 47 190" fill="none" stroke="#C8A96A" stroke-width="1.4" stroke-linecap="round" />
+          <path d="M 46 182 C 41 181, 39 184, 40 188 C 40 191, 43 192, 47 191 Z" fill="#E4ECF0" stroke="#334E60" stroke-width="0.7" />
+        </g>
+
+        <!-- Crescent Moon Mage Staff (Angled Gracefully on Left Side) -->
+        <g>
+          <line x1="47" y1="254" x2="34" y2="72" stroke="#5A4E3C" stroke-width="2.6" stroke-linecap="round" />
+          <line x1="47.6" y1="254" x2="34.6" y2="72" stroke="#D4B77A" stroke-width="1.0" stroke-opacity="0.9" />
+          <rect x="29.8" y="70" width="8" height="3.8" rx="1.2" transform="rotate(-4.1, 34, 72)" fill="#D4B77A" stroke="#334E60" stroke-width="0.7" />
+
+          <g transform="translate(32.5, 53) rotate(-6)">
+            <path d="M 3 -17 A 17 17 0 1 0 3 17 A 13.4 13.4 0 1 1 3 -17 Z" fill="#D4B77A" stroke="#334E60" stroke-width="0.8" stroke-linejoin="round" />
+            <path d="M -3 -14 A 14 14 0 0 0 -3 14" fill="none" stroke="#F8FAFC" stroke-width="0.9" stroke-opacity="0.85" stroke-linecap="round" />
+
+            <g transform="translate(2, 0)">
+              <g class="staff-orbit">
+                <circle cx="0" cy="0" r="10.2" fill="none" stroke="#86EFAC" stroke-opacity="0.55" stroke-width="0.7" stroke-dasharray="5 3.5" />
+                <rect x="-1.4" y="-1.4" width="2.8" height="2.8" fill="#86EFAC" transform="translate(0, -10.2) rotate(45)" />
+                <rect x="-1.4" y="-1.4" width="2.8" height="2.8" fill="#7DD3FC" transform="translate(10.2, 0) rotate(45)" />
+                <rect x="-1.2" y="-1.2" width="2.4" height="2.4" fill="#86EFAC" transform="translate(0, 10.2) rotate(45)" />
+                <rect x="-1.2" y="-1.2" width="2.4" height="2.4" fill="#7DD3FC" transform="translate(-10.2, 0) rotate(45)" />
+              </g>
+              <circle cx="0" cy="0" r="5.2" class="gem-ring" fill="#86EFAC" fill-opacity="0.32" />
+              <circle cx="0" cy="0" r="3.4" class="gem-core" fill="#86EFAC" stroke="#F8FAFC" stroke-width="0.75" />
+              <circle cx="-1.0" cy="-1.0" r="1.0" fill="#FFFFFF" />
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- Travelling ASCII Cloud-Sea Ripples Across Valley -->
+      <text x="226" y="314" class="ascii-xs wave-crest" style="animation-delay:0.0s" xml:space="preserve">~.-~≈~</text>
+      <text x="266" y="314" class="ascii-xs wave-crest" style="animation-delay:-0.38s" xml:space="preserve">.-~-. </text>
+      <text x="306" y="314" class="ascii-xs wave-crest" style="animation-delay:-0.76s" xml:space="preserve">~≈~.-~</text>
+      <text x="346" y="314" class="ascii-xs wave-crest" style="animation-delay:-1.14s" xml:space="preserve">.-~-. </text>
+      <text x="386" y="314" class="ascii-xs wave-crest" style="animation-delay:-1.52s" xml:space="preserve">~≈~.-~</text>
+      <text x="426" y="314" class="ascii-xs wave-crest" style="animation-delay:-1.9s" xml:space="preserve">.-~-. </text>
+      <text x="460" y="314" class="ascii-xs wave-crest" style="animation-delay:-2.28s" xml:space="preserve">~.-~</text>
+      <text x="232" y="328" class="ascii-xs wave-mid" style="animation-delay:0.0s" xml:space="preserve">≈ - ~ ·</text>
+      <text x="276" y="328" class="ascii-xs wave-mid" style="animation-delay:-0.48s" xml:space="preserve">~ · ≈ -</text>
+      <text x="320" y="328" class="ascii-xs wave-mid" style="animation-delay:-0.96s" xml:space="preserve">≈ - ~ ·</text>
+      <text x="364" y="328" class="ascii-xs wave-mid" style="animation-delay:-1.44s" xml:space="preserve">~ · ≈ -</text>
+      <text x="408" y="328" class="ascii-xs wave-mid" style="animation-delay:-1.92s" xml:space="preserve">≈ - ~ ·</text>
+      <text x="450" y="328" class="ascii-xs wave-mid" style="animation-delay:-2.4s" xml:space="preserve">~ · ≈</text>
+      <text x="228" y="342" class="ascii-xs wave-deep" fill="#3B586B" xml:space="preserve">_  ·  ~  -  _  ·  ~  -  _  ·  ~  -  _  ·  ~  -  _  ·  ~  -  _  ·</text>
     </g>
 
     <!-- =================================================================== -->
-    <!-- RIGHT EDITORIAL PROFILE + BRACKETED TERMINAL BLOCK (x=434..888)     -->
+    <!-- RIGHT SIDE: CLEAN EDITORIAL PROFILE + FROSTED ALPINE TERMINAL       -->
     <!-- =================================================================== -->
-    <!-- Eyebrow with flanking hairlines -->
-    <line x1="434" y1="53" x2="464" y2="53" stroke="#2D3640" stroke-width="0.9" />
-    <text x="473" y="56.5" class="mono-xs" fill="#BEF264" letter-spacing="2.2" font-weight="600">ATLAS.ENGINE</text>
-    <line x1="572" y1="53" x2="888" y2="53" stroke="#181E24" stroke-width="0.9" />
+    <text x="918" y="34" class="mono-xs" text-anchor="end" xml:space="preserve"><tspan fill="#4B6B7E">[ </tspan><tspan class="status-dot" fill="#4ADE80">●</tspan><tspan fill="#E2ECEF"> ONLINE </tspan><tspan fill="#4B6B7E">]</tspan></text>
 
-    <!-- Crisp Solid Typography (Zero Slop Gradient, Zero Neon Blur) -->
-    <text x="433" y="95" class="ui-sans" fill="#F4F5F6" font-size="36" font-weight="800" letter-spacing="1.2">FLECKENSALZE</text>
-    <text x="435" y="117" class="ui-sans" font-size="12.5" font-weight="500" xml:space="preserve"><tspan fill="#9CA3AF">Software Engineer  ·  Roblox Developer  </tspan><tspan fill="#BEF264" font-weight="600">(7+ yrs)</tspan></text>
+    <text x="505" y="72" class="ui-sans" fill="#F8FAFC" font-size="36" font-weight="800" letter-spacing="1.4">FLECKENSALZE</text>
+    <text x="506" y="98" class="ui-sans" font-size="13" font-weight="500" xml:space="preserve"><tspan fill="#CBD5E1">Software Engineer  ·  Roblox Developer  </tspan><tspan fill="#86EFAC" font-weight="600">(7+ yrs)</tspan></text>
 
-    <!-- Architectural Bracketed Matte Terminal Panel (x=434..888, y=136..330) -->
-    <rect x="434" y="136" width="454" height="194" rx="2" fill="#080B0D" fill-opacity="0.80" stroke="#1A2026" stroke-width="1" />
-    <!-- Crisp L-Bracket Corner Ticks -->
-    <path d="M 434 143 L 434 136 L 441 136" fill="none" stroke="#64748B" stroke-width="1.1" />
-    <path d="M 881 136 L 888 136 L 888 143" fill="none" stroke="#64748B" stroke-width="1.1" />
-    <path d="M 434 323 L 434 330 L 441 330" fill="none" stroke="#64748B" stroke-width="1.1" />
-    <path d="M 881 330 L 888 330 L 888 323" fill="none" stroke="#64748B" stroke-width="1.1" />
+    <!-- Crisp Frosted-Slate Terminal Panel (x=506..918, y=120..342) -->
+    <rect x="506" y="120" width="412" height="222" rx="4" fill="#071118" fill-opacity="0.94" stroke="#264354" stroke-width="1" />
+    <path d="M 506 128 L 506 120 L 514 120" fill="none" stroke="#86EFAC" stroke-width="1.2" />
+    <path d="M 910 120 L 918 120 L 918 128" fill="none" stroke="#86EFAC" stroke-width="1.2" />
+    <path d="M 506 334 L 506 342 L 514 342" fill="none" stroke="#86EFAC" stroke-width="1.2" />
+    <path d="M 910 342 L 918 342 L 918 334" fill="none" stroke="#86EFAC" stroke-width="1.2" />
 
-    <!-- Command Header -->
-    <text x="452" y="159" class="mono-sm" xml:space="preserve"><tspan fill="#BEF264" font-weight="700">$</tspan><tspan fill="#E5E7EB"> atlas inspect --profile fleckensalze</tspan></text>
-    <line x1="452" y1="171" x2="870" y2="171" stroke="#151B21" stroke-width="0.9" />
+    <!-- Terminal Command Header -->
+    <text x="522" y="144" class="mono" xml:space="preserve"><tspan fill="#86EFAC" font-weight="700">$</tspan><tspan fill="#F1F5F9"> atlas inspect --profile fleckensalze</tspan></text>
+    <text x="902" y="143" class="mono-xs" text-anchor="end" fill="#7DD3FC">[SYS.OK]</text>
+    <line x1="520" y1="158" x2="904" y2="158" stroke="#1E3849" stroke-width="0.9" />
 
-    <!-- Clean Tabular Monospace Rows -->
-    <text x="452" y="193" class="mono-sm" fill="#6B7280" font-weight="600">CORE</text>
-    <text x="526" y="193" class="mono-sm" xml:space="preserve"><tspan fill="#E5E7EB">C# / .NET</tspan><tspan fill="#4B5563"> · </tspan><tspan fill="#E5E7EB">SQL Server</tspan><tspan fill="#4B5563"> · </tspan><tspan fill="#E5E7EB">PrimeVue / Vite</tspan></text>
+    <!-- Active Row Scanner Markers -->
+    <text x="519" y="183" class="mono scan-0" fill="#86EFAC" font-weight="700">&gt;</text>
+    <text x="519" y="207" class="mono scan-1" fill="#86EFAC" font-weight="700">&gt;</text>
+    <text x="519" y="231" class="mono scan-2" fill="#86EFAC" font-weight="700">&gt;</text>
+    <text x="519" y="255" class="mono scan-3" fill="#86EFAC" font-weight="700">&gt;</text>
+    <text x="519" y="279" class="mono scan-4" fill="#86EFAC" font-weight="700">&gt;</text>
 
-    <text x="452" y="216" class="mono-sm" fill="#6B7280" font-weight="600">TOOLING</text>
-    <text x="526" y="216" class="mono-sm" xml:space="preserve"><tspan fill="#E5E7EB">TypeScript</tspan><tspan fill="#4B5563"> · </tspan><tspan fill="#E5E7EB">React</tspan><tspan fill="#4B5563"> · </tspan><tspan fill="#E5E7EB">Cloudflare</tspan><tspan fill="#4B5563"> · </tspan><tspan fill="#E5E7EB">Kotlin</tspan></text>
+    <!-- High-Contrast Tabular Stack Rows -->
+    <text x="532" y="183" class="mono" fill="#86EFAC" font-weight="700">CORE</text>
+    <text x="598" y="183" class="mono" xml:space="preserve"><tspan fill="#F1F5F9">C# / .NET</tspan><tspan fill="#627C8E"> · </tspan><tspan fill="#F1F5F9">SQL Server</tspan><tspan fill="#627C8E"> · </tspan><tspan fill="#F1F5F9">PrimeVue / Vite</tspan></text>
 
-    <text x="452" y="239" class="mono-sm" fill="#6B7280" font-weight="600">ROBLOX</text>
-    <text x="526" y="239" class="mono-sm" xml:space="preserve"><tspan fill="#E5E7EB">Luau (--!strict)</tspan><tspan fill="#4B5563"> · </tspan><tspan fill="#E5E7EB">Plugins</tspan><tspan fill="#4B5563"> · </tspan><tspan fill="#E5E7EB">VFX</tspan><tspan fill="#4B5563"> · </tspan><tspan fill="#E5E7EB">UI</tspan></text>
+    <text x="532" y="207" class="mono" fill="#86EFAC" font-weight="700">TOOLING</text>
+    <text x="598" y="207" class="mono" xml:space="preserve"><tspan fill="#F1F5F9">TypeScript</tspan><tspan fill="#627C8E"> · </tspan><tspan fill="#F1F5F9">React</tspan><tspan fill="#627C8E"> · </tspan><tspan fill="#F1F5F9">Cloudflare</tspan><tspan fill="#627C8E"> · </tspan><tspan fill="#F1F5F9">Kotlin</tspan></text>
 
-    <text x="452" y="262" class="mono-sm" fill="#BEF264" font-weight="600">ATLAS</text>
-    <text x="526" y="262" class="mono-sm" xml:space="preserve"><tspan fill="#F4F5F6">Janus Gate</tspan><tspan fill="#4B5563"> · </tspan><tspan fill="#F4F5F6">Sentinel MBT</tspan><tspan fill="#4B5563"> · </tspan><tspan fill="#F4F5F6">Obsidian VM</tspan></text>
+    <text x="532" y="231" class="mono" fill="#86EFAC" font-weight="700">ROBLOX</text>
+    <text x="598" y="231" class="mono" xml:space="preserve"><tspan fill="#F1F5F9">Luau</tspan><tspan fill="#627C8E"> · </tspan><tspan fill="#F1F5F9">Plugins</tspan><tspan fill="#627C8E"> · </tspan><tspan fill="#F1F5F9">VFX</tspan><tspan fill="#627C8E"> · </tspan><tspan fill="#F1F5F9">UI</tspan></text>
 
-    <text x="452" y="285" class="mono-sm" fill="#9CA3AF" font-weight="600">ORIGIN</text>
-    <text x="526" y="285" class="mono-sm" fill="#D1D5DB">Fury Tank System @ Tridon</text>
+    <text x="532" y="255" class="mono" fill="#7DD3FC" font-weight="700">ATLAS</text>
+    <text x="598" y="255" class="mono" xml:space="preserve"><tspan fill="#F8FAFC">Janus Gate</tspan><tspan fill="#627C8E"> · </tspan><tspan fill="#F8FAFC">Sentinel MBT</tspan><tspan fill="#627C8E"> · </tspan><tspan fill="#F8FAFC">Obsidian VM</tspan></text>
 
-    <line x1="452" y1="299" x2="870" y2="299" stroke="#151B21" stroke-width="0.9" />
+    <text x="532" y="279" class="mono" fill="#A9B4B9" font-weight="700">ORIGIN</text>
+    <text x="598" y="279" class="mono" fill="#E2ECEF">Fury Tank System @ Tridon</text>
 
-    <!-- Minimal Terminal Footer Prompt -->
-    <text x="452" y="317.5" class="mono-sm" xml:space="preserve"><tspan fill="#BEF264" font-weight="700">&gt;</tspan><tspan fill="#9CA3AF"> ready</tspan></text>
-    <rect class="cursor" x="502" y="307.5" width="6.5" height="12" fill="#BEF264" />
-    <text x="870" y="317" class="mono-xs" text-anchor="end" fill="#4B5563" letter-spacing="0.6">ATLAS.CORE // SYNC 100%</text>
+    <!-- Terminal Footer -->
+    <line x1="520" y1="300" x2="904" y2="300" stroke="#1E3849" stroke-width="0.9" />
+    <text x="522" y="324" class="mono" xml:space="preserve"><tspan fill="#86EFAC" font-weight="700">&gt;</tspan><tspan fill="#CBD5E1"> ready </tspan><tspan class="cursor" fill="#86EFAC" font-weight="700">_</tspan></text>
+
+    <text x="808" y="324" class="mono-xs" text-anchor="end" fill="#839AA6" letter-spacing="0.4">ATLAS.CORE // SYNC</text>
+    <rect x="816" y="317" width="3" height="8" rx="0.5" class="sync-bar" style="animation-delay:0.0s" />
+    <rect x="821" y="317" width="3" height="8" rx="0.5" class="sync-bar" style="animation-delay:-0.25s" />
+    <rect x="826" y="317" width="3" height="8" rx="0.5" class="sync-bar" style="animation-delay:-0.5s" />
+    <rect x="831" y="317" width="3" height="8" rx="0.5" class="sync-bar" style="animation-delay:-0.75s" />
+    <rect x="836" y="317" width="3" height="8" rx="0.5" class="sync-bar" style="animation-delay:-1.0s" />
+    <rect x="841" y="317" width="3" height="8" rx="0.5" class="sync-bar" style="animation-delay:-1.25s" />
+    <rect x="846" y="317" width="3" height="8" rx="0.5" class="sync-bar" style="animation-delay:-1.5s" />
+    <rect x="851" y="317" width="3" height="8" rx="0.5" class="sync-bar" style="animation-delay:-1.75s" />
+    <text x="902" y="324" class="mono-xs" text-anchor="end" fill="#86EFAC" font-weight="600">100%</text>
+
+    <!-- Minimalist Floating Bottom-Right Control Pills -->
+    <g transform="translate(808, 357)">
+      <rect class="pill-0" x="0"  y="0" width="24" height="24" rx="5" fill="#09151E" fill-opacity="0.94" stroke="#2A4659" stroke-width="0.9" />
+      <path d="M 7 15 H 17 C 18.2 15 19 14.1 19 13 C 19 11.9 18.1 11.1 17 11.1 C 16.7 9.4 15.2 8.2 13.4 8.2 C 11.5 8.2 10 9.6 9.8 11.4 C 8.4 11.5 7.2 12.6 7.2 14 C 7.2 14.5 7.4 15 7 15 Z" fill="none" stroke="#94ADB8" stroke-width="1.1" stroke-linejoin="round" />
+
+      <rect class="pill-1" x="29" y="0" width="24" height="24" rx="5" fill="#09151E" fill-opacity="0.94" stroke="#2A4659" stroke-width="0.9" />
+      <path d="M 35 10 Q 38 8, 41 10 T 47 10 M 35 13.5 Q 38 11.5, 41 13.5 T 47 13.5 M 35 17 Q 38 15, 41 17 T 47 17" fill="none" stroke="#94ADB8" stroke-width="1.1" stroke-linecap="round" />
+
+      <rect class="pill-2" x="58" y="0" width="24" height="24" rx="5" fill="#09151E" fill-opacity="0.94" stroke="#2A4659" stroke-width="0.9" />
+      <path d="M 72.5 7.5 A 4.8 4.8 0 1 0 74.5 15.5 A 3.8 3.8 0 1 1 72.5 7.5 Z" fill="none" stroke="#86EFAC" stroke-width="1.1" stroke-linejoin="round" />
+
+      <rect class="pill-3" x="87" y="0" width="24" height="24" rx="5" fill="#09151E" fill-opacity="0.94" stroke="#2A4659" stroke-width="0.9" />
+      <text x="99" y="15.5" class="ascii-xs" text-anchor="middle" fill="#E2ECEF" font-weight="700">&gt;_</text>
+    </g>
   </g>
 </svg>
